@@ -23,6 +23,20 @@ Do not put any code outside "infrared.plugin" method. It will not be included an
 When accessing data/functions/methods which are part of plugin/viewController keyword "this" has to be used (e.g this.myOtherFunction()).
 System will automatically detect is desired data/function/method in plugin or viewController and proceed accordingly.
 
+### Define JSPlugin in JSON UI file
+
+    {
+        "id" : "my_screen_id",
+        "controller" : {
+            ...
+            "jsPluginPath" : "my_screen_plugin.js",
+            ...
+        }
+    }
+
+Plugin should be defined in "controller" section with key "jsPluginPath". 
+If file is inside Xcode project file name is enough (e.g. "my_screen_plugin.js"). If file should be loaded from server full path should be entered (e.g. "https://www.mysite.com/my_project/my_screen_plugin.js")
+
 ## "UIViewController" interface methods
 
 System provided number of methods which are equivalent to "UIViewController" methods:
@@ -49,7 +63,7 @@ Each of those will be automatically called when ever OS calls UIViewController e
 
 ## Data Binding
 
-Data binding can be defined with JS data structures. Any change to those will automatically trigger UI update. 
+Data binding can be defined with JS data structures. Any change inside plugin function to those data structures will automatically trigger UI update for associated view component. 
 
 Do not use data binding with huge structures in JS - there is a bug in JavaScriptCore which will cause app to crash.
 
