@@ -47,10 +47,14 @@ System provided number of methods which are equivalent to "UIViewController" met
 
 Each of those will be automatically called when ever OS calls UIViewController equivalents. This allow tracking of viewController state inside plugin and can remove need for implementing custom viewController (--  here link to explanation how to implement custom VC --).
 
-Best fit:
-- manipulating UI elements
-- updating viewController data
+## Data Binding
 
-Limitation (not recommended):
-- if there is need to process big amount of data (and speed is important)
-  - in this case is best to use custom ViewController and connect it to JSON UI file (-- link to custom VC here --)
+Data binding can be defined with JS data structures. Any change to those will automatically trigger UI update. 
+
+Do not use data binding with huge structures in JS - there is a bug in JavaScriptCore which will cause app to crash.
+
+### IMPORTANT - JavaScriptCore framework bug:
+- because of bug data binding in JS data structures is limited to 3 levels
+ - read more about this bug here: http://stackoverflow.com/questions/27568249/javascriptcore-nested-call-performance-issue
+- if there is need to change value in levels deeper then 3 you need to 
+- we'll remove this limitation as soon as bug is fixed
