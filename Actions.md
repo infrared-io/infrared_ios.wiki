@@ -17,7 +17,7 @@ Actions keys inside JSON UI description files:
 - editingDidEndActions
 - editingDidEndOnExitActions
 
-### Example
+### Example for `touchUpInsideActions `
 
 ```json
 {
