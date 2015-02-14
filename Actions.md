@@ -1,5 +1,5 @@
 
-System provides number of actions that are associated to UIControl events, gesture recognisers, table row selection, map pin selection. 
+System provides number of actions that are associated to UIControl events, gesture recognisers, table row selection, map pin selection, etc. 
 
 ## UIControl events
 
