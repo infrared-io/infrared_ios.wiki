@@ -86,6 +86,17 @@ Method could have any number of parameters - zero or more.
 
 System defines action which is called when user taps on table row (cell). This can be set for `tableView` and/or `tableViewCell`. Action defined in `tableView` component applies to every cell, unless there is action set on `tableViewCell`. In that case priority has `tableViewCell`. System will never execute both actions.
 
+Every method has 3 arguments:
+
+- `tableView` - this is TableView component on which action happened  
+- `indexPath` - this is IndexPath of cell  
+- `data` - NSDictionary with data used in cell
+
+When defining method with parameters, in action, names "tableView", "indexPath" and "data" have to be be used. System recognised only those keyword.
+If different names are used system behaviour is unpredictable.
+
+Method could have any number of parameters - zero or more.
+
 ###Example
 
 ```json
