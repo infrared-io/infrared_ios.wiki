@@ -1,4 +1,7 @@
-There are number of methods available in JSPlugin, which should simplify process of showing new viewController - ether as next in navigation-stack (push_) or as modal dialog (present_).
+There are number of methods available in JSPlugin, which should simplify process of 
+1) showing new viewController - ether as next in navigation-stack (push_) or as modal dialog (present_)
+2) getting view and showing/hiding view
+3) getting viewController
 
 Methods:
 
@@ -12,6 +15,13 @@ Methods:
     - (void) presentViewControllerWithId:(NSString *)viewControllerId animated:(BOOL)animated;
     - (void) presentViewControllerWithId:(NSString *)viewControllerId animated:(BOOL)animated withData:(id)data;
     - (void) dismissViewControllerAnimated:(BOOL)animated;
+
+    - (IRView *) viewWithId:(NSString *)viewId;
+    - (void)showComponentWithId:(NSString *)componentId;
+    - (void)hideComponentWithId:(NSString *)componentId;
+
+    - (NSArray *) controllersWithId:(NSString *)controllerId;
+    - (NSArray *) controllersWithScreenId:(NSString *)screenId;
 
 
 When calling those methods inside plugin keyword "this" is necessary.
