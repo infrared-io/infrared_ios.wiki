@@ -90,6 +90,13 @@ System defines action which is called when user taps on table row (cell). This c
 
 ## Map pin selection
 
+Map action support is based on pin interaction. Pin has 2 types of action:
+
+- `selectAnnotationAction`
+ - called when pin's state changes to selected (e.g. when user taps on pin)
+- `deselectAnnotationAction`
+ - called when pin's state changes to deselected (e.g. when user taps on map, outside of any pin)
+
 ### Example
 
 ```json
