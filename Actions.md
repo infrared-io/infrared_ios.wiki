@@ -30,7 +30,7 @@ Every method from UIControl group has 2 arguments:
 When defining method with parameters, in action, names "control" and "event" have to be be used. System recognised only those keyword.   
 If different names are used system behaviour is unpredictable.
 
-Method could have any number of parameters - zero or more, like
+Method could have any number of parameters - zero or more, like:
 
 - `this.myMethod();` 
 - `this.myMethod(control);`  
