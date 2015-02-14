@@ -1,6 +1,6 @@
 In cases when JSPlugin is not sufficient to accomplish a goal, custom viewController should be used. Typical case is processing huge amount of data.
 
-There are couple prerequisites to properly define custom viewController:
+There are couple prerequisites to properly define custom viewController (those are related to .h file):
 
 1. Class `IRViewController` has to be extended
 
@@ -8,6 +8,8 @@ There are couple prerequisites to properly define custom viewController:
 
 3. Data and methods that need to be available in JSPlugin had be to part of additional (user defined) protocol (in example below `MyCustomVCExport`)
  - this protocol must extent protocol `JSExport`
+
+There are NO prerequisites that apply to .m file. 
 
 ### Example:
 
