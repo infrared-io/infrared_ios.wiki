@@ -97,6 +97,8 @@ Map action support is based on pin interaction. Pin has 2 types of action:
 - `deselectAnnotationAction`
  - called when pin's state changes to deselected (e.g. when user taps on map, outside of any pin)
 
+This can be set for `mapView` and/or `pinAnnotationView `/`calloutAnnotationView `. Action defined in `mapView ` component applies to every pin, unless there is action set on `pinAnnotationView `/`calloutAnnotationView `. In that case priority has `pinAnnotationView `/`calloutAnnotationView `. System will never execute both actions.
+
 ### Example
 
 ```json
