@@ -59,4 +59,33 @@ Component can contain number of gesture recognisers.
 
 ## Table row selection
 
+System defines action which is called when user taps on table row (cell). This can be set for 'tableView' and/or 'tableViewCell'. Action defined in 'tableView' component applies to every cell, unless there is action set on 'tableViewCell'. In that case priority has 'tableViewCell'. System will never execute both action.
+
+###Example
+
+```json
+{
+    "id" : "results_table_view",
+    "type" : "tableView",
+    "selectRowAction" : "this.showProductDetails(data);",
+    "cells" : [
+        {
+            "id" : "less_details_cell",
+            "type" : "tableViewCell",
+            "subviews" : [
+              
+            ]
+        },
+        {
+            "id" : "more_details_cell",
+            "type" : "tableViewCell",
+            "selectRowAction" : "this.showMoreProductDetails(data);",
+            "subviews" : [
+              
+            ]
+        }
+    ]
+}    
+```
+
 ## Map pin selection
