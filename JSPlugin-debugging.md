@@ -24,3 +24,4 @@ Then in Safari open Developer menu and if app is on:
 2. Device
  - select menu item with your device name (it should be below "iOS Simulator")
  - in sub-menu locate your app's section and select menu item named as your project
+
