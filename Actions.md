@@ -1,4 +1,9 @@
-System provides number of actions that are associated to UIControl events. Following component support UIControl events (JSON component type key): `button`, `textField`, `switch`, `stepper`, `slider`, `segmentedControl`, `pageControl`, `dataPicker`
+
+System provides number of actions that are associated to UIControl events, gesture recognisers, table row selection, map pin selection. 
+
+## UIControl events
+
+Following component support UIControl events (JSON component type key): `button`, `textField`, `switch`, `stepper`, `slider`, `segmentedControl`, `pageControl`, `dataPicker`
 
 Actions keys inside JSON UI description files:
 
@@ -27,3 +32,9 @@ Actions keys inside JSON UI description files:
     "touchUpInsideActions" : "this.showLeftMenu()"
 }
 ```
+
+## Gesture recogniser 
+
+## Table row selection
+
+## Map pin selection
