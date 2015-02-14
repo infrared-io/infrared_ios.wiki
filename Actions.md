@@ -22,12 +22,15 @@ Actions keys inside JSON UI description files:
 - editingDidEndActions \[`UIControlEventEditingDidEnd`\]
 - editingDidEndOnExitActions \[`UIControlEventEditingDidEndOnExit`\]
 
-Every method from UIControl group has 2 arguments:
+Every method from UIControl group has 2+2 arguments:
 
 - `control` - this is component on which action is defines (e.g. Button)
 - `event` - this is event object
+- 2 extra arguments are available only when component (e.g. Button) is inside `tableViewCell`:
+ - `tableView` - this is TableView component on which action happened  
+ - `indexPath` - this is IndexPath of cell  
 
-When defining method with parameters, in action, names "control" and "event" have to be be used. System recognised only those keyword.   
+When defining method with parameters, in action, names "control", "event", "tableView" and "indexPath" have to be be used. System recognised only those keyword.   
 If different names are used system behaviour is unpredictable.
 
 Method could have any number of parameters - zero or more, like:
@@ -36,6 +39,8 @@ Method could have any number of parameters - zero or more, like:
 - `this.myMethod(control);`  
 - `this.myMethod(control, event);`  
 - `this.myMethod(control, event, someOtherParam);`  
+- `this.myMethod(control, event, tableView, indexPath);`  
+- `this.myMethod(control, event, tableView, indexPath, someOtherParam);`  
 - `this.myMethod(someParam);`  
 
 ### Example
