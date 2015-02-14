@@ -7,4 +7,4 @@ How to create JSON UI file?
 
 [[How to create JSPlugin?|JSPlugin]]
 
-How to create custom viewController?
+[[How to create custom viewController?|Custom-viewController]]
