@@ -1,10 +1,10 @@
 JSPlugin (JavaScript Plugin) is optional extension to any JSON UI file. 
 
 Plugin has predefined format (look below in Example section):
-- it must have unique name (as 1st parameter of "infrared.plugin" method)
-- it must have dictionary with data and/or functions (as 2nd parameter of "infrared.plugin" method)
+- it must have unique name (as 1st parameter of `infrared.plugin` method)
+- it must have dictionary with data and/or functions (as 2nd parameter of `infrared.plugin` method)
 
-Do not put any code outside "infrared.plugin" method. It will not be included and may prevent system to properly load the Plugin.
+Do not put any code outside `infrared.plugin` method. It will not be included and may prevent system to properly load the Plugin.
 
 ### Example:
 
@@ -20,7 +20,7 @@ Do not put any code outside "infrared.plugin" method. It will not be included an
     });
 
 
-When accessing data/functions/methods which are part of Plugin/ViewController keyword "this" has to be used (e.g `this.myOtherFunction()`).
+When accessing data/functions/methods which are part of Plugin/ViewController keyword `this` has to be used (e.g `this.myOtherFunction()`).
 System will automatically detect is desired data/function/method in Plugin or ViewController and proceed accordingly.
 
 ### Define JSPlugin in JSON UI file
@@ -34,12 +34,12 @@ System will automatically detect is desired data/function/method in Plugin or Vi
         }
     }
 
-Plugin should be defined in "controller" section with key "jsPluginPath". 
-If file is inside Xcode project file name is enough (e.g. "my_screen_plugin.js"). If file should be loaded from server full path should be entered (e.g. "https://www.mysite.com/my_project/my_screen_plugin.js")
+Plugin should be defined in `"controller"` section with key `"jsPluginPath"`. 
+If file is inside Xcode project file name is enough (e.g. `"my_screen_plugin.js"`). If file should be loaded from server full path should be entered (e.g. `"https://www.mysite.com/my_project/my_screen_plugin.js"`)
 
-## "UIViewController" interface methods
+## UIViewController interface methods
 
-System provided number of methods which are equivalent to "UIViewController" methods:
+System provided number of methods which are equivalent to UIViewController methods:
 
     infrared.plugin("myPluginName", {
         "viewDidLoad" : function () {
@@ -65,11 +65,9 @@ Each of those will be automatically called when ever OS calls UIViewController e
 
 Data binding can be defined with JS data structures. Any change inside Plugin function to those data structures will automatically trigger UI update for associated view component. 
 
-System track data structure update inside Plugin functions up to the 3rd level. If there is need to change value in levels deeper then 3 you need to replace block to the 3 level. 
+System tracks data structure updates, inside Plugin functions, up to the 3rd level. If there is need to change value in levels deeper then 3 you need to replace block to the 3 level. In data below whole block "3rd_level" would need to be reset.
 
 We'll remove this limitation as soon as bug is fixed.
-
-In data below whole block "3rd_level" would need to be reset.
 
     {
         "1st_level" :
@@ -84,7 +82,7 @@ In data below whole block "3rd_level" would need to be reset.
         }
     }
 
-Do not use data binding with huge structures in JS - there is a bug in JavaScriptCore which will cause app to crash.
+Do not use data binding with huge structures in JS - system is not optimised for that.
 
 ### IMPORTANT - JavaScriptCore framework bug:
 Because of bug data binding in JS data structures is limited to 3 levels
