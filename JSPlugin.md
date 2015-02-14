@@ -7,32 +7,33 @@ Plugin has predefined format (look below in Example section):
 Do not put any code outside `infrared.plugin` method. It will not be included and may prevent system to properly load the Plugin.
 
 ### Example:
-
-    infrared.plugin("myPluginName", {
-        "myInt" : 2,
-        "myString" : "",
-        "myFunction" : function () {
-            this.myOtherFunction();
-        },
-        "myOtherFunction" : function () {
-            console.log("show this message in Xcode console")
-        }
-    });
-
+```javascript
+infrared.plugin("myPluginName", {
+    "myInt" : 2,
+    "myString" : "",
+    "myFunction" : function () {
+        this.myOtherFunction();
+    },
+    "myOtherFunction" : function () {
+        console.log("show this message in Xcode console")
+    }
+});
+```
 
 When accessing data/functions/methods which are part of Plugin/ViewController keyword `this` has to be used (e.g `this.myOtherFunction()`).
 System will automatically detect is desired data/function/method in Plugin or ViewController and proceed accordingly.
 
 ### Define JSPlugin in JSON UI file
-
-    {
-        "id" : "my_screen_id",
-        "controller" : {
-            ...
-            "jsPluginPath" : "my_screen_plugin.js",
-            ...
-        }
+```json
+{
+    "id" : "my_screen_id",
+    "controller" : {
+        ...
+        "jsPluginPath" : "my_screen_plugin.js",
+        ...
     }
+}
+```
 
 Plugin should be defined in `"controller"` section with key `"jsPluginPath"`. 
 If file is inside Xcode project file name is enough (e.g. `"my_screen_plugin.js"`). If file should be loaded from server full path should be entered (e.g. `"https://www.mysite.com/my_project/my_screen_plugin.js"`)
@@ -41,23 +42,25 @@ If file is inside Xcode project file name is enough (e.g. `"my_screen_plugin.js"
 
 System provided number of methods which are equivalent to UIViewController methods:
 
-    infrared.plugin("myPluginName", {
-        "viewDidLoad" : function () {
-            
-        },
-        "viewWillAppear" : function (animated) {
-            
-        },
-        "viewDidAppear" : function (animated) {
-            
-        },
-        "viewWillDisappear" : function (animated) {
-            
-        },
-        "viewDidDisappear" : function (animated) {
-            
-        }
-    });
+```javascript
+infrared.plugin("myPluginName", {
+    "viewDidLoad" : function () {
+        
+    },
+    "viewWillAppear" : function (animated) {
+        
+    },
+    "viewDidAppear" : function (animated) {
+        
+    },
+    "viewWillDisappear" : function (animated) {
+        
+    },
+    "viewDidDisappear" : function (animated) {
+        
+    }
+});
+```
 
 Each of those will be automatically called when ever OS calls UIViewController equivalents. This allow tracking of ViewController state inside Plugin and can remove need for implementing [[custom ViewController|Custom-viewController]].
 
@@ -69,18 +72,20 @@ System tracks data structure updates, inside Plugin functions, up to the 3rd lev
 
 We'll remove this limitation as soon as bug is fixed.
 
+```json
+{
+    "1st_level" :
     {
-        "1st_level" :
+        "2nd_level" : 
         {
-            "2nd_level" : 
+            "3rd_level" : 
             {
-                "3rd_level" : 
-                {
-                    "some_property" : "changes to this value will not be picked up by system"
-                }
+                "some_property" : "changes to this value will not be picked up by system"
             }
         }
     }
+}
+```
 
 Do not use data binding with huge structures in JS - system is not optimised for that.
 
