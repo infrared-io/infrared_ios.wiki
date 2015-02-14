@@ -25,5 +25,12 @@ Then in Safari open Developer menu and if app is on:
  - select menu item with your device name (it should be below "iOS Simulator")
  - in sub-menu locate your app's section and select menu item named as your project
 
+App section contains number of items named JSContext. Do not select those - they represent temporary objects which will be cleaned automatically.  
 
-[[jsdebug_safari_1.png]]
+| [[images/jsdebug_safari_1.png|alt=js-debug-selection]] |
+|:--------:|
+| Selecting right menu item for Web Inspector |
+
+| [[images/safari_web_inspector.png|alt=js-debug-selection]] |
+|:--------:|
+| Web Inspector with added breakpoint |
