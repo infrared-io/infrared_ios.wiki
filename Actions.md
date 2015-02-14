@@ -29,7 +29,7 @@ Actions keys inside JSON UI description files:
     "id" : "show_side_menu_button",
     "type" : "button",
     "normalImage" : "circle.png",
-    "touchUpInsideActions" : "this.showSideMenu()"
+    "touchUpInsideActions" : "this.showSideMenu();"
 }
 ```
 
