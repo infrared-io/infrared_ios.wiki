@@ -5,6 +5,6 @@ How to create JSON UI file?
 - ...
 - How to create custom UI component?
 
-How to create JSPlugin?
+[[How to create JSPlugin?|JSPlugin]]
 
 How to create custom viewController?
