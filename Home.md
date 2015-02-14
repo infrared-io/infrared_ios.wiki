@@ -2,7 +2,7 @@ How to start (project template)?
 
 How to create JSON UI file?
 - List of SDK component
-- Actions
+- [[Actions|Actions]]
 - ...
 - How to create custom UI component?
 
