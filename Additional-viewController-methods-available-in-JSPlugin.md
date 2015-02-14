@@ -1,9 +1,12 @@
-There are number of methods available in JSPlugin, which should simplify process of 
-1) showing new ViewController - ether as next in navigation-stack (push_) or as modal dialog (present_)
-2) getting view and showing/hiding view
-3) getting ViewController
+There are number of methods available in JSPlugin, which should simplify process of
 
-Methods:
+1. showing new ViewController - ether as next in navigation-stack (`push...`) or as modal dialog (`present...`)
+
+2. getting view and showing/hiding view
+
+3. getting ViewController
+
+### Methods:
 
     - (void) pushViewControllerWithScreenId:(NSString *)screenId animated:(BOOL)animated;
     - (void) pushViewControllerWithScreenId:(NSString *)screenId animated:(BOOL)animated withData:(id)data;
