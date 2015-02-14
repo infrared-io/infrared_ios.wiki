@@ -2,7 +2,7 @@ System provides number of actions that are associated to UIControl events.
 
 Actions keys inside JSON UI description files:
 
-- touchDownActions
+- touchDownActions \[`UIControlEventTouchDown`\]
  - supported in following UI components: `button`
 - touchDownRepeatActions
 - touchDragInsideActions
