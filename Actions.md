@@ -22,13 +22,21 @@ Actions keys inside JSON UI description files:
 - editingDidEndActions \[`UIControlEventEditingDidEnd`\]
 - editingDidEndOnExitActions \[`UIControlEventEditingDidEndOnExit`\]
 
-Every method from UIControl group has 2 parameters:
+Every method from UIControl group has 2 arguments:
 
 - `control` - this is component on which action is defines (e.g. Button)
 - `event` - this is event object
 
 When defining method with parameters, in action, names "control" and "event" have to be be used. System recognised only those keyword.   
 If different names are used system behaviour is unpredictable.
+
+Method could have any number of parameters - zero or more, like
+
+- `this.myMethod();` 
+- `this.myMethod(control);`  
+- `this.myMethod(control, event);`  
+- `this.myMethod(control, event, someOtherParam);`  
+- `this.myMethod(someParam);`  
 
 ### Example
 
@@ -47,12 +55,14 @@ All component that extend UIView support gesture recognisers. This includes all 
 
 Component can contain number of gesture recognisers.
 
-Every method has 1 parameter:
+Every method has 1 argument:
 
 - `gestureRecognizer` - this is UIGestureRecognizer object from which source component can be read (e.g. gestureRecognizer.view)
 
 When defining method with parameters, in action, name "gestureRecognizer" has to be be used. System recognised only that keyword.   
 If different name is used system behaviour is unpredictable.
+
+Method could have any number of parameters - zero or more.
 
 ### Example
 
