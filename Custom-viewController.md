@@ -1,4 +1,4 @@
-In cases when JSPlugin is not sufficient to accomplish a goal, custom viewController should be used. Typical case is processing huge amount of data.
+In cases when JSPlugin is not sufficient to accomplish a goal, custom viewController should be used. Typical case is processing huge amount of data or implementing custom behaviour not supported by system.
 
 There are couple prerequisites to properly define custom viewController (those are related to .h file):
 
