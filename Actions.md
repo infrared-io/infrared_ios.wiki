@@ -140,6 +140,16 @@ Map action support is based on pin interaction. Pin has 2 types of action:
 
 This can be set for `mapView` and/or `pinAnnotationView `/`calloutAnnotationView `. Action defined in `mapView ` component applies to every pin, unless there is action set on `pinAnnotationView `/`calloutAnnotationView `. In that case priority has `pinAnnotationView `/`calloutAnnotationView `. System will never execute both actions.
 
+Every method has 2 arguments:
+
+- `mapView` - this is MapView component on which action happened  
+- `data` - NSDictionary with data used in pin
+
+When defining method with parameters, in action, names "mapView" and "data" have to be be used. System recognised only those keyword.
+If different names are used system behaviour is unpredictable.
+
+Method could have any number of parameters - zero or more.
+
 ### Example
 
 ```json
