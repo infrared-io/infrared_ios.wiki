@@ -13,3 +13,14 @@ Only app installed with Xcode and with development provisioning profile can be d
 In Safari's Preferences go to Advanced tab and confirm that checkbox "Show Developer menu in menu bar" is selected.
 
 ### Debugging process
+
+Run the app and wait until is installed on Simulator/Device and started.
+
+Then in Safari open Developer menu and if app is on:
+
+1. Simulator
+ - select menu item "iOS Simulator"
+ - in sub-menu locate your app's section (in image below it's "infrared" title) and select menu item named as your project (in image below it's "infrared_ios.app")  
+2. Device
+ - select menu item with your device name (it should be below "iOS Simulator")
+ - in sub-menu locate your app's section and select menu item named as your project
