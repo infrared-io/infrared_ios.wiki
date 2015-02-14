@@ -4,7 +4,7 @@ Debugging works with Simulator and Device.
 
 ### Prerequisites 
 
-To be able to debug app on device, "Web Inspector" must be enabled. This can be checked in device's Settings app by going into sub-optoin "Safari" -> "Advanced".  
+To be able to debug app on device, "Web Inspector" must be enabled. This can be checked in device's Settings app by going into sub-section "Safari" -> "Advanced".  
 
 Device has to be connected to computer by cable.
 
