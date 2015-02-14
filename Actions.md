@@ -22,6 +22,14 @@ Actions keys inside JSON UI description files:
 - editingDidEndActions \[`UIControlEventEditingDidEnd`\]
 - editingDidEndOnExitActions \[`UIControlEventEditingDidEndOnExit`\]
 
+Every method from UIControl group has 2 parameters:
+
+- `control` - this is component on which action is defines (e.g. Button)
+- `event` - this is event object
+
+When defining method in action with parameter names "control" and "event" have to be be used. System recognised only those keyword.   
+If different names are used system behaviour is unpredictable.
+
 ### Example
 
 ```json
@@ -29,7 +37,7 @@ Actions keys inside JSON UI description files:
     "id" : "show_side_menu_button",
     "type" : "button",
     "normalImage" : "circle.png",
-    "touchUpInsideActions" : "this.showSideMenu();"
+    "touchUpInsideActions" : "this.showSideMenu(control, event);"
 }
 ```
 
@@ -129,6 +137,7 @@ This can be set for `mapView` and/or `pinAnnotationView `/`calloutAnnotationView
 ## `navigationItem` & `barButtonItem`
 
 `barButtonItem` is component used only in Toolbar and `navigationItem`.
+
 `navigationItem` is component used only in NavigationBar.
 
 ### Example
