@@ -27,6 +27,8 @@ Then in Safari open Developer menu and if app is on:
 
 App section contains number of items named JSContext. Do not select those - they represent temporary objects which will be cleared automatically.  
 
+In Web Inspector just set breakpoint at position where execution should be paused.
+
 | [[images/jsdebug_safari_1.png|alt=js-debug-selection]] |
 |:--------:|
 | Selecting right menu item for Web Inspector |
