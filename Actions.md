@@ -27,7 +27,7 @@ Every method from UIControl group has 2 parameters:
 - `control` - this is component on which action is defines (e.g. Button)
 - `event` - this is event object
 
-When defining method in action with parameter names "control" and "event" have to be be used. System recognised only those keyword.   
+When defining method with parameters, in action, names "control" and "event" have to be be used. System recognised only those keyword.   
 If different names are used system behaviour is unpredictable.
 
 ### Example
@@ -46,6 +46,13 @@ If different names are used system behaviour is unpredictable.
 All component that extend UIView support gesture recognisers. This includes all component provided by system with exception of following (JSON component type key): `navigationItem`, `barButtonItem`. Those two have their own support for actions so gesture recognisers are not necessary.
 
 Component can contain number of gesture recognisers.
+
+Every method has 1 parameter:
+
+- `gestureRecognizer` - this is UIGestureRecognizer object from which source component can be read (e.g. gestureRecognizer.view)
+
+When defining method with parameters, in action, name "gestureRecognizer" has to be be used. System recognised only that keyword.   
+If different name is used system behaviour is unpredictable.
 
 ### Example
 
