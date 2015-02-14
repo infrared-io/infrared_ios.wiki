@@ -89,3 +89,30 @@ System defines action which is called when user taps on table row (cell). This c
 ```
 
 ## Map pin selection
+
+### Example
+
+```json
+{
+    "id" : "map_with_results",
+    "type" : "mapView",
+    "annotations" : [
+        {
+            "id" : "map_annotation",
+            "type" : "annotationView",
+            "pin" : {
+              "id" : "map_annotation_pin",
+              "type" : "pinAnnotationView",
+              "selectAnnotationAction" : "this.showMapShopOverlay(data);",
+              "deselectAnnotationAction" : ""
+            },
+            "callout" : {
+              "id" : "map_annotation_callout",
+              "type" : "calloutAnnotationView",
+              "selectAnnotationAction" : "",
+              "deselectAnnotationAction" : "this.hideMapShopOverlay();"
+            }
+        }
+    ]
+}
+```
