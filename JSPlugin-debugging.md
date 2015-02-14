@@ -31,6 +31,6 @@ App section contains number of items named JSContext. Do not select those - they
 |:--------:|
 | Selecting right menu item for Web Inspector |
 
-| [[images/safari_web_inspector2.png|alt=js-debug-selection]] |
+| [[images/safari_web_inspector.png|alt=js-debug-selection]] |
 |:--------:|
 | Web Inspector with added breakpoint |
