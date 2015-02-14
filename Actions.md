@@ -183,6 +183,15 @@ Method could have any number of parameters - zero or more.
 
 `navigationItem` is component used only in NavigationBar.
 
+Every method from UIControl group has 1 argument:
+
+- `control` - this is component on which action is defines (e.g. BarButtonItem) 
+
+When defining method with parameters, in action, name "control" has to be be used. System recognised only that keyword.   
+If different names are used system behaviour is unpredictable.
+
+Method could have any number of parameters - zero or more.
+
 ### Example
 
 ```json
