@@ -8,7 +8,7 @@ How to create JSON UI file?
 
 [[How to create JSPlugin?|JSPlugin]]
 - [[How to push/present new ViewController and show/hide view?|Additional-viewController-methods-available-in-JSPlugin]]
-- How to manipulate UI in JSPlugin?
+- How to manipulate UI from JSPlugin?
 - [[How to debug JSPlugin code?|JSPlugin-debugging]]
 
 [[How to create custom ViewController?|Custom-viewController]]
