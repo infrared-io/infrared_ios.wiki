@@ -1,4 +1,4 @@
-System provides number of actions that are associated to UIControl events. Following component support UIControl events (JSON component type): `button`, `textField`, `switch`, `stepper`, `slider`, `segmentedControl`, `pageControl`, `dataPicker`
+System provides number of actions that are associated to UIControl events. Following component support UIControl events (JSON component type key): `button`, `textField`, `switch`, `stepper`, `slider`, `segmentedControl`, `pageControl`, `dataPicker`
 
 Actions keys inside JSON UI description files:
 
