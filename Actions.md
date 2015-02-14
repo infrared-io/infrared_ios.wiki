@@ -16,3 +16,14 @@ Actions keys inside JSON UI description files:
 - editingChangedActions
 - editingDidEndActions
 - editingDidEndOnExitActions
+
+### Example
+
+```json
+{
+    "id" : "show_side_menu_button",
+    "type" : "button",
+    "normalImage" : "circle.png",
+    "touchUpInsideActions" : "this.showLeftMenu()"
+}
+```
