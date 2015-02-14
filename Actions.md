@@ -125,3 +125,21 @@ This can be set for `mapView` and/or `pinAnnotationView `/`calloutAnnotationView
     ]
 }
 ```
+
+## `navigationItem` & `barButtonItem`
+
+`barButtonItem` is component used only in Toolbar and `navigationItem`.
+`navigationItem` is component used only in NavigationBar.
+
+### Example
+
+```json
+{
+    "id": "bar_button_1",
+    "type": "barButtonItem",
+    "style": "UIBarButtonItemStylePlain",
+    "title": "My title",
+    "backgroundColor" : "#ff000080",
+    "action" : "this.action(control);"
+}    
+```
