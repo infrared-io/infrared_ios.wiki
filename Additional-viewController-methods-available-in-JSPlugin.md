@@ -1,7 +1,7 @@
 There are number of methods available in JSPlugin, which should simplify process of 
-1) showing new viewController - ether as next in navigation-stack (push_) or as modal dialog (present_)
+1) showing new ViewController - ether as next in navigation-stack (push_) or as modal dialog (present_)
 2) getting view and showing/hiding view
-3) getting viewController
+3) getting ViewController
 
 Methods:
 
