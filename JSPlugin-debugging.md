@@ -1,6 +1,6 @@
 System is designed to enable debugging of functions in JSPlugin. For debugging Safari's 'Web Inspector" is suggested.
 
-Debugging work with Simulator and Device.  
+Debugging works with Simulator and Device.  
 
 ### Prerequisites 
 
