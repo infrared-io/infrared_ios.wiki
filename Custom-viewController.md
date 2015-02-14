@@ -13,23 +13,25 @@ There are NO prerequisites that apply to .m file.
 
 ### Example:
 
-    #import <UIKit/UIKit.h>
-    #import <Foundation/Foundation.h>
-    #import "IRViewController.h"
+```objc
+#import <UIKit/UIKit.h>
+#import <Foundation/Foundation.h>
+#import "IRViewController.h"
 
-    @protocol MyCustomVCExport <JSExport>
+@protocol MyCustomVCExport <JSExport>
 
-    @property (nonatomic) BOOL boolValue;
-    @property (nonatomic, strong) NSString *stringValue; 
+@property (nonatomic) BOOL boolValue;
+@property (nonatomic, strong) NSString *stringValue; 
 
-    - (void) myCustomMethod:(NSString *)string;
-    - (NSSring *) myOtherCustomMethod:(NSDictionary *)dict secondParam:(NSNumber *)number;
+- (void) myCustomMethod:(NSString *)string;
+- (NSSring *) myOtherCustomMethod:(NSDictionary *)dict secondParam:(NSNumber *)number;
 
-    @end
+@end
 
-    // --------------------------------------------------------------------------------------------------------------------
+// --------------------------------------------------------------------------------------------------------------------
 
-    @interface MyCustomVC : IRViewController <IRViewControllerExport, MyCustomVCExport>
+@interface MyCustomVC : IRViewController <IRViewControllerExport, MyCustomVCExport>
 
 
-    @end
+@end
+```
