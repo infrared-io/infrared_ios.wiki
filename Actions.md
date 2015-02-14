@@ -1,24 +1,23 @@
-System provides number of actions that are associated to UIControl events.
+System provides number of actions that are associated to UIControl events. Following component support UIControl events (JSON component type): `button`, `textField`, `switch`, `stepper`, `slider`, `segmentedControl`, `pageControl`, `dataPicker`
 
 Actions keys inside JSON UI description files:
 
 - touchDownActions \[`UIControlEventTouchDown`\]
- - supported in following UI components: `button`
-- touchDownRepeatActions
-- touchDragInsideActions
-- touchDragOutsideActions
-- touchDragEnterActions
-- touchDragExitActions
-- touchUpInsideActions
-- touchUpOutsideActions
-- touchCancelActions
-- valueChangedActions
-- editingDidBeginActions
-- editingChangedActions
-- editingDidEndActions
-- editingDidEndOnExitActions
+- touchDownRepeatActions \[`UIControlEventTouchDownRepeat`\]
+- touchDragInsideActions \[`UIControlEventTouchDragInside`\]
+- touchDragOutsideActions \[`UIControlEventTouchDragOutside`\]
+- touchDragEnterActions \[`UIControlEventTouchDragEnter`\]
+- touchDragExitActions \[`UIControlEventTouchDragExit`\]
+- touchUpInsideActions \[`UIControlEventTouchUpInside`\]
+- touchUpOutsideActions \[`UIControlEventTouchUpOutside`\]
+- touchCancelActions \[`UIControlEventTouchCancel`\]
+- valueChangedActions \[`UIControlEventValueChanged`\]
+- editingDidBeginActions \[`UIControlEventEditingDidBegin`\]
+- editingChangedActions \[`UIControlEventEditingChanged`\]
+- editingDidEndActions \[`UIControlEventEditingDidEnd`\]
+- editingDidEndOnExitActions \[`UIControlEventEditingDidEndOnExit`\]
 
-### Example for `touchUpInsideActions `
+### Example
 
 ```json
 {
