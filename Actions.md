@@ -59,7 +59,7 @@ Component can contain number of gesture recognisers.
 
 ## Table row selection
 
-System defines action which is called when user taps on table row (cell). This can be set for 'tableView' and/or 'tableViewCell'. Action defined in 'tableView' component applies to every cell, unless there is action set on 'tableViewCell'. In that case priority has 'tableViewCell'. System will never execute both action.
+System defines action which is called when user taps on table row (cell). This can be set for `tableView` and/or `tableViewCell`. Action defined in `tableView` component applies to every cell, unless there is action set on `tableViewCell`. In that case priority has `tableViewCell`. System will never execute both actions.
 
 ###Example
 
