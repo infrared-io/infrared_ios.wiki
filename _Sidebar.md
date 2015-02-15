@@ -16,7 +16,6 @@ How to create JSON UI file?
 [[System Architecture]]
 
 ***
-***
 
 How to search this Wiki?
  - no built-in search for Github's Wiki
