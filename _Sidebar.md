@@ -17,6 +17,5 @@ How to create JSON UI file?
 
 ***
 
-How to search this Wiki?
- - no built-in search for Github's Wiki
- - use extensions like "[[Github Wiki Search|https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc]]" for Chrome
+Q: How to search this Wiki?  
+A: There is no built-in search for Github's Wiki. Use extensions like "[[Github Wiki Search|https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc]]" for Chrome
