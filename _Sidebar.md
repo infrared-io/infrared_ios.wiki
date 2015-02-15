@@ -14,3 +14,9 @@ How to create JSON UI file?
 [[How to create custom ViewController?|Custom-viewController]]
 
 [[System Architecture]]
+
+###
+
+How to search this Wiki?
+ - not built-in search for Github Wiki
+ - use extensions like "Github Wiki Search" for Chrome: https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc
