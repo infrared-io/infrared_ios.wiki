@@ -1,7 +1,7 @@
 List of SDK component
 
 
-UIView  
+[[UIView|UIView]]  
 UILabel  
 UIImageView  
 UIButton  
@@ -26,4 +26,3 @@ UIToolbar
 
 *UICollectionView  
 *ViewPlayer
-
