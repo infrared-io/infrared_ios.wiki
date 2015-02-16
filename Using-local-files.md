@@ -18,7 +18,7 @@ App.json (JSON UI paths)
   "screens": [
     {
       "deviceType": "phone",
-      "path": "shope_entrance.json"
+      "path": "shop_entrance.json"
     },
     {
       "deviceType": "phone",
