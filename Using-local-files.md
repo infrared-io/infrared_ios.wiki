@@ -23,8 +23,19 @@ During build process Xcode copies all resources in root folder (unless default b
     }
   ],
   "mainScreenId": "shope_entrance_id",
-  "variant": "dev",
+  "label": "dev",
   "version": 27
+}
+```
+
+```json
+{
+    "id" : "my_screen_id",
+    "controller" : {
+        
+        "jsPluginPath" : "my_screen_plugin.js",
+        
+    }
 }
 ```
 
