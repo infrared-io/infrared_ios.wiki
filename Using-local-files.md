@@ -27,3 +27,11 @@ During build process Xcode copies all resources in root folder (unless default b
   "version": 27
 }
 ```
+
+```json
+{
+  "id" : "disclosure_image_pin",
+  "type" : "imageView",
+  "image" : "disclosure.png"
+}
+```
