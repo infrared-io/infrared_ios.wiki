@@ -7,7 +7,7 @@ There are couple prerequisites to properly define custom ViewController (those a
 2. Protocol `IRViewControllerExport` has to be registered (NO method should be implemented in .m file)
 
 3. Data and methods that need to be available in JSPlugin had be to part of additional (user defined) protocol (in example below `MyCustomVCExport`)
- - this protocol must extent protocol `JSExport`
+ - this protocol must extend protocol `JSExport`
 
 There are NO prerequisites that apply to .m file. 
 
