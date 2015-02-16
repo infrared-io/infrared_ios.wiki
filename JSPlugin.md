@@ -15,7 +15,8 @@ infrared.plugin("myPluginName", {
         this.myOtherFunction();
     },
     "myOtherFunction" : function () {
-        console.log("show this message in Xcode console")
+        console.log("show this message in Safari's Web Inspector console")
+        console.nslog("show this message in Xcode console")
     }
 });
 ```
