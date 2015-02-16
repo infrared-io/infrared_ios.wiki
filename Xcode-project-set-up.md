@@ -20,7 +20,7 @@ target "MyApp" do
   pod 'infrared'
   
   # Other cocoa-pods
-  pod 'Facebook-iOS-SDK' #, '~> 3.12.0'
+  pod 'Facebook-iOS-SDK'
 
   inhibit_all_warnings!
 
