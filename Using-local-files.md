@@ -7,3 +7,23 @@ System uses following file types:
 
 During build process Xcode copies all resources in root folder (unless default behaviour is changed by user). To reference local file entering file name is enough (e.g. "product_details_screen.json" or "circle.png").
 
+### Example
+
+```json
+{
+  "id": "demo_app",
+  "screens": [
+    {
+      "deviceType": "phone",
+      "path": "shope_entrance.json"
+    },
+    {
+      "deviceType": "phone",
+      "path": "product_details.json"
+    }
+  ],
+  "mainScreenId": "shope_entrance_id",
+  "variant": "dev",
+  "version": 27
+}
+```
