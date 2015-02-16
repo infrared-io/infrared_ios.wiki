@@ -1,4 +1,4 @@
-To develop app files can be stored inside Xcode project.
+Files used by system can be stored inside Xcode project.
 
 System uses following file types:   
 - JSON UI files
