@@ -7,7 +7,7 @@ System uses following file types:
 
 During build process Xcode copies all resources in root folder (unless default behaviour is changed by user). To reference local file entering file name is enough (e.g. `product_details_screen.json` or `circle.png`).
 
-If project uses remote resources in combination with `baseUrl` (defined in App.json), use prefix `file://` to ensure that local file is loaded. 
+If project uses remote resources in combination with `baseUrl` parameter (defined in App.json), use prefix `file://` to ensure that local file is loaded. 
 
 ### Example
 
