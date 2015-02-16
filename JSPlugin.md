@@ -70,6 +70,7 @@ Data binding can be defined with JS data structures. Any change inside Plugin fu
 
 System tracks data structure updates, inside Plugin functions, up to the 3rd level. If there is need to change value in levels deeper then 3rd you need to replace block to the 3rd level. In data below whole block "3rd_level" would need to be re-set.
 
+3rd level limitation is imposed by bug in JavaScriptCore framework (read more about this in section below).
 We'll remove this limitation as soon as bug is fixed.
 
 ```json
@@ -90,5 +91,5 @@ We'll remove this limitation as soon as bug is fixed.
 Do not use data binding with huge structures in JS - system is not optimised for that.
 
 ### IMPORTANT - JavaScriptCore framework bug:
-Because of bug data binding in JS data structures is limited to 3 levels
+Because of bug, data binding in JS data structures is limited to 3 levels
  - read more about this bug here: http://stackoverflow.com/questions/27568249/javascriptcore-nested-call-performance-issue
