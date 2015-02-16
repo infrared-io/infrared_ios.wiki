@@ -9,6 +9,7 @@ During build process Xcode copies all resources in root folder (unless default b
 
 ### Example
 
+App.json (JSON UI paths)
 ```json
 {
   "id": "demo_app",
@@ -28,6 +29,7 @@ During build process Xcode copies all resources in root folder (unless default b
 }
 ```
 
+Screen.json (JSPlugin path)
 ```json
 {
     "id" : "my_screen_id",
@@ -39,6 +41,7 @@ During build process Xcode copies all resources in root folder (unless default b
 }
 ```
 
+Screen.json (image path)
 ```json
 {
   "id" : "disclosure_image_pin",
