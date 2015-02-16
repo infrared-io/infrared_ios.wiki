@@ -1,7 +1,7 @@
 Basic configuration
 - [[How to add infrared library to Xcode project (cocoa-pod or direct import)?|Xcode-project-set-up]]
 - [[How to develop app with local files?|Using-local-files]]
-- How to develop app with remote files?
+- [[How to develop app with remote files?|Using-remote-files]]
 
 JSON UI
 - How to create JSON UI file?
