@@ -68,7 +68,7 @@ Each of those will be automatically called when ever OS calls UIViewController e
 
 Data binding can be defined with JS data structures. Any change inside Plugin function to those data structures will automatically trigger UI update for associated view component. 
 
-System tracks data structure updates, inside Plugin functions, up to the 3rd level. If there is need to change value in levels deeper then 3 you need to replace block to the 3 level. In data below whole block "3rd_level" would need to be reset.
+System tracks data structure updates, inside Plugin functions, up to the 3rd level. If there is need to change value in levels deeper then 3rd you need to replace block to the 3rd level. In data below whole block "3rd_level" would need to be re-set.
 
 We'll remove this limitation as soon as bug is fixed.
 
