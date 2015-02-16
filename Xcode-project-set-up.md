@@ -1,3 +1,5 @@
+Infrared works with iOS version 7.0 and later versions.
+
 ## Set-up infrared CocoaPods
 
 If you are new to CocoaPods read hear how to install it: http://guides.cocoapods.org/using/getting-started.html  
