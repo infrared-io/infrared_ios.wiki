@@ -19,8 +19,8 @@ To add JS file to app bundle do following:
 2. select your target  
 3. select "Build Phases" tab  
 4. expand group "Copy Bundle Resources"  
- - ensure that all your JSPlugin files are included  
- - if any is missing add it by dragging file from Project Navigator  
+ - ensure that all project's JSPlugin files are included  
+ - if any is missing add it by dragging from Project Navigator  
 
 ### Example
 
