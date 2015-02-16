@@ -1,5 +1,5 @@
-Project set-up
-- How to set-up app (cocoa-pod or direct import)?
+Basic configuration
+- How to set-up Xcode project (cocoa-pod or direct import)?
 - How to develop app with local files?
 - How to develop app with remote files?
 
