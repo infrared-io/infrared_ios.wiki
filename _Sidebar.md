@@ -1,17 +1,27 @@
-How to start (project template)?
+Project set-up
+- How to set-up app (cocoa-pod or direct import)?
+- How to develop app with local files?
+- How to develop app with remote files?
 
-How to create JSON UI file?
+JSON UI
+- How to create JSON UI file?
 - [[List of SDK component|List-of-SDK-component]]
 - [[Actions|Actions]]
 - ...
 - How to create custom UI component?
 
-[[How to create JSPlugin?|JSPlugin]]
+JSPlugin
+- [[How to create JSPlugin?|JSPlugin]]
 - [[How to push/present new ViewController and show/hide view?|Additional-viewController-methods-available-in-JSPlugin]]
 - How to manipulate UI from JSPlugin?
 - [[How to debug JSPlugin code?|JSPlugin-debugging]]
 
-[[How to create custom ViewController?|Custom-viewController]]
+Custom ViewController
+- [[How to create custom ViewController?|Custom-viewController]]
+
+Versioning and Labeling
+- How to do versioning/labeling with dropbox?
+- How to do versioning/labeling with local/remote server?
 
 [[System Architecture]]
 
