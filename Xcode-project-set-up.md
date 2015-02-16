@@ -9,4 +9,22 @@ Once CocoaPods set-up is finished just add following pod to your Podfile:
 pod 'infrared'
 ```
 
+### Example
+
+``` ruby
+source 'https://github.com/CocoaPods/Specs.git'
+platform :ios, "7.0"
+
+target "MyApp" do
+
+  pod 'infrared'
+  
+  # Other cocoa-pods
+  pod 'Facebook-iOS-SDK' #, '~> 3.12.0'
+
+  inhibit_all_warnings!
+
+end
+```
+
 ## Set-up Xcode project with direct code import
