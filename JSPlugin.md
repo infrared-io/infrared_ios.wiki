@@ -74,13 +74,23 @@ Each of those will be automatically called when ever OS calls UIViewController e
 
 Data binding can be defined with JS data structures. Any change inside Plugin function to those data structures will automatically trigger UI update for associated view component. 
 
-System tracks data structure updates, inside Plugin functions (e.g. `myInt`, `myString`, `myData `, `myData. value_2 `). When data binding value is changed system updates UI component.
-Changing sub-values in data structures do NOT trigger UI update. If sub-value is changed and there is need to update UI method `...` should be called explicitly.
+System tracks data structure updates, inside Plugin functions (e.g. `this.myInt`, `this.myString`, `this.myData `, `this.myData.value_2`). When data binding value is changed system updates UI component.
 
-Do not use data binding with huge structures in JS - system is not optimised for that.
+Changing sub-values (e.g. `this.myData.value_3`) in bind data structures (e.g. `this.myData`) will NOT trigger UI update. If sub-value is changed and there is need to update UI method `...` should be called explicitly.
 
 ### Example
 
 ```json
-
+{
+    "id" : "table_view_id",
+    "type" : "tableView",
+    "rowHeight" : 100,
+    "dataBinding" : [
+      {
+        "property" : "tableData",
+        "data" : "this.tableData"
+      }
+    ],
+    "cells" : []
+}
 ```
