@@ -11,6 +11,11 @@ Do not put any code outside `infrared.plugin` method. It will not be included an
 infrared.plugin("myPluginName", {
     "myInt" : 2,
     "myString" : "",
+    "myData" : {
+        "value_1" : 123,
+        "value_2" : "value",
+        "value_3" : ["arrow_value_1", "arrow_value_2"]
+    },
     "myFunction" : function () {
         this.myOtherFunction();
     },
@@ -69,28 +74,13 @@ Each of those will be automatically called when ever OS calls UIViewController e
 
 Data binding can be defined with JS data structures. Any change inside Plugin function to those data structures will automatically trigger UI update for associated view component. 
 
-System tracks data structure updates, inside Plugin functions, up to the 3rd level. If there is need to change value in levels deeper then 3rd you need to replace block to the 3rd level. In data below whole block "3rd_level" would need to be re-set.
-
-3rd level limitation is imposed by bug in JavaScriptCore framework (read more about this in section below).
-We'll remove this limitation as soon as bug is fixed.
-
-```json
-{
-    "1st_level" :
-    {
-        "2nd_level" : 
-        {
-            "3rd_level" : 
-            {
-                "some_property" : "changes to this value will not be picked up by system"
-            }
-        }
-    }
-}
-```
+System tracks data structure updates, inside Plugin functions (e.g. `myInt`, `myString`, `myData `, `myData. value_2 `). When data binding value is changed system updates UI component.
+Changing sub-values in data structures do NOT trigger UI update. If sub-value is changed and there is need to update UI method `...` should be called explicitly.
 
 Do not use data binding with huge structures in JS - system is not optimised for that.
 
-### IMPORTANT - JavaScriptCore framework bug:
-Because of bug, data binding in JS data structures is limited to 3 levels
- - read more about this bug here: http://stackoverflow.com/questions/27568249/javascriptcore-nested-call-performance-issue
+### Example
+
+```json
+
+```
