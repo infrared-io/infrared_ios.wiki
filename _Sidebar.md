@@ -25,7 +25,9 @@ Versioning and Labeling
 - How to do versioning/labeling with dropbox?
 - How to do versioning/labeling with local/remote server?
 
-[[System Architecture]]
+System Architecture
+- Component model Architecture
+- JSPlugin Architecture
 
 ***
 
