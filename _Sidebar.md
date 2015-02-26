@@ -27,6 +27,7 @@ Versioning and Labeling
 
 System Architecture
 - Component model Architecture
+- Data Binding Architecture
 - JSPlugin Architecture
 
 ***
