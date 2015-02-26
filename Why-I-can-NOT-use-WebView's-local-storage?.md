@@ -6,7 +6,8 @@
 
 Apple implemented functionality for persisting WebView's local storage. In theory, following code should enable local storage:
 ```objc
-[[NSUserDefaults standardUserDefaults] setBool:YES forKey:@"WebKitStoreWebDataForBackup"];
+[[NSUserDefaults standardUserDefaults] setBool:YES 
+                                        forKey:@"WebKitStoreWebDataForBackup"];
 ```   
 **BUT**, there is bug in implementation and this doesn't work.
 
