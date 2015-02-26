@@ -16,7 +16,7 @@ JSPlugin
 - [[How to push/present new ViewController and show/hide view?|Additional-viewController-methods-available-in-JSPlugin]]
 - How to manipulate (create/update/remove) UI components?
 - [[How to debug JSPlugin code?|JSPlugin-debugging]]
-- Why I can NOT use WebView local storage?
+- [[Why I can NOT use WebView local storage?|Why-I-can-NOT-use-WebView's-local-storage%3F]]
 
 Custom ViewController
 - [[How to create custom ViewController?|Custom-viewController]]
