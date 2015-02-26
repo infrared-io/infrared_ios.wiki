@@ -3,8 +3,10 @@ Basic configuration
 - [[How to develop app with local files?|Using-local-files]]
 - [[How to develop app with remote files?|Using-remote-files]]
 
-JSON UI
+App JSON
 - How to configure project's `App.json`?
+
+JSON UI
 - How to create JSON UI file?
 - [[List of SDK component|List-of-SDK-component]]
 - [[Actions|Actions]]
