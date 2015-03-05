@@ -7,7 +7,7 @@ It has following parameters:
   - `path`: path to screen file (local or remote)
 - `jsLibraries`: list of path to all JS libraries (local of remote)
 - `mainScreenId`: id of starting screen - needed by infrared library to know what screen to show at start
-- `baseUrl`: 
+- `baseUrl`: this param should be used if majority of files/resources are on one server, then instead of full url for each file only relative url can be used
 
 `App.json` is NOT required name, file could have any name.
 
