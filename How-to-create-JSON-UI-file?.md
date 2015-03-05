@@ -14,6 +14,34 @@ Every Screen file consist of following blocks:
 - `navigationController`: defines behaviour of Screen in navigation controller stack
 - `sideMenu`: defines behaviour of side menu (left or/and right). It's implemented as [["RESideMenu" component|https://github.com/romaonthego/RESideMenu]]
 
+### Example
+
+```json
+"controller" : {
+  "id" : "am_main_screen_vc",
+  "useExistingClass" : "AMMainVC",
+  "controllerType" : "viewController",
+  "title" : "Home",
+  "jsPluginPath" : "am_main_screen_plugin.js",
+  "preferredStatusBarStyle" : "UIStatusBarStyleLightContent",
+  "autoLayoutKeyboardHandling" : false,
+  "navigationController" : {
+    "autoAddIfNeeded" : true,
+    "hideNavigationBar" : true
+  },
+  "sideMenu" : {
+    "enable" : true,
+    "backgroundImage" : "sm_background.png",
+    "menuPreferredStatusBarStyle" : "UIStatusBarStyleLightContent",
+    "panGestureEnabled" : false,
+    "panFromEdge" : false,
+    "parallaxEnabled" : true,
+    "leftMenuScreenId" : "am_left_sm_screen",
+    "rightMenuScreenId" : ""
+  }
+}
+```
+
 ## `navigationController` sub-block
 
 `navigationController` behaviour could be controlled through following params:
@@ -44,32 +72,6 @@ Every Screen file consist of following blocks:
 ## `sideMenu` sub-block
 
 ### Example
-
-```json
-"controller" : {
-  "id" : "am_main_screen_vc",
-  "useExistingClass" : "AMMainVC",
-  "controllerType" : "viewController",
-  "title" : "Home",
-  "jsPluginPath" : "am_main_screen_plugin.js",
-  "preferredStatusBarStyle" : "UIStatusBarStyleLightContent",
-  "autoLayoutKeyboardHandling" : false,
-  "navigationController" : {
-    "autoAddIfNeeded" : true,
-    "hideNavigationBar" : true
-  },
-  "sideMenu" : {
-    "enable" : true,
-    "backgroundImage" : "sm_background.png",
-    "menuPreferredStatusBarStyle" : "UIStatusBarStyleLightContent",
-    "panGestureEnabled" : false,
-    "panFromEdge" : false,
-    "parallaxEnabled" : true,
-    "leftMenuScreenId" : "am_left_sm_screen",
-    "rightMenuScreenId" : ""
-  }
-}
-```
 
 # `view` block
 
