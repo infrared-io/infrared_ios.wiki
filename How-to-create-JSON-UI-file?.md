@@ -99,7 +99,6 @@ Every Screen file consist of following blocks:
 - `bouncesHorizontally`:
 - `menuPreferredStatusBarStyle`:
 - `menuPrefersStatusBarHidden`:
-
 - `leftMenuScreenId`:
 - `rightMenuScreenId`:
 
