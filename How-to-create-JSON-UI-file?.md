@@ -73,6 +73,19 @@ Every Screen file consist of following blocks:
 
 ### Example
 
+```json
+"sideMenu" : {
+  "enable" : true,
+  "backgroundImage" : "sm_background.png",
+  "menuPreferredStatusBarStyle" : "UIStatusBarStyleLightContent",
+  "panGestureEnabled" : false,
+  "panFromEdge" : false,
+  "parallaxEnabled" : true,
+  "leftMenuScreenId" : "am_left_sm_screen",
+  "rightMenuScreenId" : ""
+}
+```
+
 # `view` block
 
 # Full Example
