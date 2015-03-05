@@ -4,9 +4,9 @@ JSON UI (or Screen) is equivalent of iOS UIViewController. System automatically 
 If there is a need, user can provide custom ViewController for Screen - for more details look [[here|Custom-viewController]].
 
 Every Screen file consist of following blocks:
-- `id`:
-- `controller`:
-- `view`:
+- `id`: unique string (per App label/version) for Screen 
+- `controller`: defines behaviour of ViewController associated to Screen
+- `view`: defines UI for Screen
 
 # `controller` block
 
