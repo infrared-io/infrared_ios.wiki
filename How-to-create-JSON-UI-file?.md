@@ -83,6 +83,7 @@ Following extensions are available:
 
 ## `sideMenu` sub-block
 
+[[RESideMenu|https://github.com/romaonthego/RESideMenu]] version 4.0.x is used.
 
 `sideMenu` behaviour could be controlled through following params:
 - `animationDuration`:
