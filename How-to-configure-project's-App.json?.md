@@ -8,6 +8,13 @@ It has following parameters:
 - `jsLibraries`: list of path to all JS libraries (local of remote)
 - `mainScreenId`: id of starting screen - needed by infrared library to know what screen to show at start
 - `baseUrl`: this param should be used if majority of files/resources are on one server, then instead of full url for each file only relative url can be used
+- `i18n`: map that defines available languages. It has following information:
+  - `languages`: list of maps where every element hold following information:
+    - `language_key`: 2 letter language key (e.g. "en")
+    - `language_file_path`: path to language file (local or remote)
+  - `default`: default language key - used when there is no match for device language
+- `label`: defines label key (white label key) which should be used to differentiate customers (not end customers but companies which purchased product, e.g. version for CocaCola and Pepsi) if app is white labeled. If app is not white labeled this param is not important, but should NOT be empty (put any string)
+- `version`: integer number defining app version. Used to track version updates. Every time new version should be loaded on devices (phones, tablets) this number should be increased
 
 `App.json` is NOT required name, file could have any name.
 
