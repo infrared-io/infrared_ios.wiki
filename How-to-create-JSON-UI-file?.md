@@ -71,6 +71,38 @@ Every Screen file consist of following blocks:
 
 ## `sideMenu` sub-block
 
+
+`sideMenu` behaviour could be controlled through following params:
+- `animationDuration`:
+- `backgroundImage`:
+- `panGestureEnabled`:
+- `panFromEdge`:
+- `panMinimumOpenThreshold`:
+- `interactivePopGestureRecognizerEnabled`:
+- `scaleContentView`:
+- `scaleBackgroundImageView`:
+- `scaleMenuView`:
+- `contentViewShadowEnabled`:
+- `contentViewShadowColor`:
+- `contentViewShadowOffset`:
+- `contentViewShadowOpacity`:
+- `contentViewShadowRadius`:
+- `contentViewScaleValue`:
+- `contentViewInLandscapeOffsetCenterX`:
+- `contentViewInPortraitOffsetCenterX`:
+- `parallaxMenuMinimumRelativeValue`:
+- `parallaxMenuMaximumRelativeValue`:
+- `parallaxContentMinimumRelativeValue`:
+- `parallaxContentMaximumRelativeValue`:
+- `menuViewControllerTransformation`:
+- `parallaxEnabled`:
+- `bouncesHorizontally`:
+- `menuPreferredStatusBarStyle`:
+- `menuPrefersStatusBarHidden`:
+
+- `leftMenuScreenId`:
+- `rightMenuScreenId`:
+
 ### Example
 
 ```json
