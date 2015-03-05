@@ -1,4 +1,4 @@
-App.json is main file for infrared app. It holds all information library need to be able to build app.
+App.json is main file for infrared app. It holds all information library need to build app.
 
 It has following parameters:
 - `id`: arbitrari string
