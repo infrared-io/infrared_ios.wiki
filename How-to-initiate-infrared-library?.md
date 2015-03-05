@@ -1,4 +1,4 @@
-Infrared library should be initiate in app's AppDelegate class. In method `- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions` following line should be added:
+Infrared library should be initiate in app's AppDelegate class. In method `application:didFinishLaunchingWithOptions:` following line should be added:
 
 ```objc
 [[Infrared sharedInstance] buildInfraredAppFromPath:@"local_or_remote_path_to_app_json"];
