@@ -1,4 +1,11 @@
+App.json is main file for infrared app. It holds all information library need to be able to build app.
 
+It has following parameters:
+- `id`: arbitrari string
+- `screens`: list of maps where every element hold following information:
+  - `deviceType`: defines for which device type should screen be used. Could have values `phone`, `tablet` or both (`phone, tablet`)
+  - `path`: path to screen file (local or remote)
+- `jsLibraries`: list of path to all JS libraries (local of remote)
 
 
 `App.json` is NOT required name, file could have any name.
