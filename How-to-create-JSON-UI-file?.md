@@ -3,6 +3,15 @@ JSON UI file basic block in creating your app. In infrared's terminology it repr
 JSON UI (or Screen) is equivalent of iOS UIViewController. System automatically created ViewController for every Screen.  
 If there is a need, user can provide custom ViewController for Screen - for more details look [[here|Custom-viewController]].
 
+Every Screen file consist of following blocks:
+- `id`:
+- `controller`:
+- `view`:
+
+# `controller` block
+
+# `view` block
+
 ###Example
 
 ```json
