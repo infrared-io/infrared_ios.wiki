@@ -10,7 +10,19 @@ Every Screen file consist of following blocks:
 
 # `controller` block
 
-`controller` block defines behaviour of ViewController and all it's extensions, which are:
+`controller` block defines behaviour of ViewController and all it's extensions.
+
+It's behaviour could be controlled through following params:
+- `title`:
+- `useExistingClass`:
+- `jsPluginPath`:
+- `preferredStatusBarStyle`:
+- `prefersStatusBarHidden`:
+- `autoLayoutKeyboardHandling`:
+- `enableAutoScrollToFocusedComponent`:
+- `enableAutoToolbarKeyboardHeader`:
+
+Following extensions are available:
 - `navigationController`: defines behaviour of Screen in navigation controller stack
 - `sideMenu`: defines behaviour of side menu (left or/and right). It's implemented as [["RESideMenu" component|https://github.com/romaonthego/RESideMenu]]
 
