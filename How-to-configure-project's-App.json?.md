@@ -1,0 +1,1 @@
+How to configure project's App.json?
