@@ -4,7 +4,7 @@ Basic configuration
 - [[How to develop app with remote files?|Using-remote-files]]
 
 App JSON
-- [[How to configure project's `App.json`?|How to configure project's App.json?]]
+- [[How to configure project's App.json?|How to configure project's App.json?]]
 
 JSON UI
 - How to create JSON UI file?
