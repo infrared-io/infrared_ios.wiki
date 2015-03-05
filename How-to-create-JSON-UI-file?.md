@@ -16,6 +16,31 @@ Every Screen file consist of following blocks:
 
 ## `navigationController` sub-block
 
+`navigationController` behaviour could be controlled through following params:
+- `autoAddIfNeeded`:
+- `hideNavigationBar`:
+- `navigationBarTintColor`:
+- `navigationTintColor`:
+- `navigationTitleColor`:
+- `navigationTitleFont`:
+- `backIndicatorImage`:
+- `backIndicatorNoText`:
+
+### Example
+
+```json
+"navigationController" : {
+  "autoAddIfNeeded" : true,
+  "hideNavigationBar" : true,
+  "navigationBarTintColor" : "#00B9F1",
+  "navigationTintColor" : "#ffffff",
+  "navigationTitleColor" : "#ffffff",
+  "navigationTitleFont" : "HelveticaNeue-Light, 18",
+  "backIndicatorImage" : "local_or_remote_path_to_image",
+  "backIndicatorNoText" : true,
+}
+```
+
 ## `sideMenu` sub-block
 
 ### Example
@@ -48,7 +73,7 @@ Every Screen file consist of following blocks:
 
 # `view` block
 
-### Full Example
+# Full Example
 
 ```json
 {
