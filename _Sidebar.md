@@ -4,6 +4,10 @@ Basic configuration
 - [[How to develop app with local files?|Using-local-files]]
 - [[How to develop app with remote files?|Using-remote-files]]
 
+Examples
+- Complete app 1
+- Complete app 2
+
 App JSON
 - [[How to configure project's App.json?|How to configure project's App.json?]]
 
