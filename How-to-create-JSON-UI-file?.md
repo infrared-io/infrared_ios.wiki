@@ -10,9 +10,41 @@ Every Screen file consist of following blocks:
 
 # `controller` block
 
+## `navigationController` sub-block
+
+## `sideMenu` sub-block
+
+### Example
+
+```json
+"controller" : {
+  "id" : "am_main_screen_vc",
+  "useExistingClass" : "AMMainVC",
+  "controllerType" : "viewController",
+  "title" : "Home",
+  "jsPluginPath" : "am_main_screen_plugin.js",
+  "preferredStatusBarStyle" : "UIStatusBarStyleLightContent",
+  "autoLayoutKeyboardHandling" : false,
+  "navigationController" : {
+    "autoAddIfNeeded" : true,
+    "hideNavigationBar" : true
+  },
+  "sideMenu" : {
+    "enable" : true,
+    "backgroundImage" : "sm_background.png",
+    "menuPreferredStatusBarStyle" : "UIStatusBarStyleLightContent",
+    "panGestureEnabled" : false,
+    "panFromEdge" : false,
+    "parallaxEnabled" : true,
+    "leftMenuScreenId" : "am_left_sm_screen",
+    "rightMenuScreenId" : ""
+  }
+}
+```
+
 # `view` block
 
-###Example
+### Full Example
 
 ```json
 {
