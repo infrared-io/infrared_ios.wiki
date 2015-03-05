@@ -12,7 +12,7 @@ App JSON
 - [[How to configure project's App.json?|How to configure project's App.json?]]
 
 JSON UI
-- * [[How to create JSON UI file?]]
+- * [[How to create JSON UI (Screen) file?|How-to-create-JSON-UI-file?]]
 - [[List of SDK component|List-of-SDK-component]]
 - [[Actions|Actions]]
 - Auto Layout
