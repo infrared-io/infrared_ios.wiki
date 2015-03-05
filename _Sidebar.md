@@ -15,6 +15,7 @@ JSON UI
 - * [[How to create JSON UI file?]]
 - [[List of SDK component|List-of-SDK-component]]
 - [[Actions|Actions]]
+- Auto Layout
 - Data Binding
 - ...
 - How to create custom UI component?
