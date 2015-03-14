@@ -21,6 +21,9 @@ JSON UI
 - ...
 - How to create custom UI component?
 
+JSON UI - Advanced
+- How to make element visible only in some orientations (not all supported by Screen)?
+
 JSPlugin
 - [[How to create JSPlugin?|JSPlugin]]
 - [[How to push/present new ViewController and show/hide view?|Additional-viewController-methods-available-in-JSPlugin]]
