@@ -27,7 +27,7 @@ JSON UI - Advanced
 JSPlugin
 - [[How to create JSPlugin?|JSPlugin]]
 - [[How to push/present new ViewController and show/hide view?|Additional-viewController-methods-available-in-JSPlugin]]
-- How to manipulate (create/update/remove) UI components?
+- [[How to manipulate (create/update/remove) UI components?]]
 - [[How to set local and remote image?]]
 - [[How to debug JSPlugin code?|JSPlugin-debugging]]
 - [[Why I can NOT use WebView's local storage?|Why-I-can-NOT-use-WebView's-local-storage?]]
