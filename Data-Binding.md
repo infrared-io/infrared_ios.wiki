@@ -1,0 +1,3 @@
+Doesn't work with position in Array (both in JS and ObjC).
+
+...
