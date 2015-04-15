@@ -16,7 +16,7 @@ JSON UI
 - [[List of SDK component|List-of-SDK-component]]
 - [[Actions|Actions]]
 - Auto Layout
-- [[Data Binding]]
+- * [[Data Binding]]
 - Keyboard handling
 - ...
 - How to create custom UI component?
