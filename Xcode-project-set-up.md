@@ -8,7 +8,7 @@ Here you can read how to set-up CocoaPods: http://guides.cocoapods.org/using/usi
 Once CocoaPods set-up is finished just add following pod to your Podfile:
  
 ```
-pod 'infrared'
+pod 'Infrared'
 ```
 
 ### Example
@@ -19,7 +19,7 @@ platform :ios, "7.0"
 
 target "MyApp" do
 
-  pod 'infrared'
+  pod 'Infrared'
   
   # Other cocoa-pods
   pod 'Facebook-iOS-SDK'
