@@ -5,8 +5,8 @@ Basic configuration
 - [[How to develop app with remote files?|Using-remote-files]]
 
 Examples
-- Complete app 1
-- Complete app 2
+- Example App 1
+- Example App 2
 
 App JSON
 - [[How to configure project's App.json?|How to configure project's App.json?]]
