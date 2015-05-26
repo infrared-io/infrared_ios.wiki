@@ -3,7 +3,6 @@ Basic configuration
 - [[How to initiate infrared library?|How-to-initiate-infrared-library?]]
 - [[How to develop app with local files?|Using-local-files]]
 - [[How to develop app with remote files?|Using-remote-files]]
-- [[How to test auto-update process?]]
 
 Examples
 - Example App 1
@@ -39,6 +38,7 @@ Custom ViewController
 Versioning and Labeling
 - How to do versioning/labeling with dropbox?
 - How to do versioning/labeling with local/remote server?
+- [[How to test auto-update process?]]
 
 System Architecture
 - Component model Architecture
