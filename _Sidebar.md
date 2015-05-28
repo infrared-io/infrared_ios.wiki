@@ -32,6 +32,9 @@ JSPlugin
 - [[How to debug JSPlugin code?|JSPlugin-debugging]]
 - [[Why I can NOT use WebView's local storage?|Why-I-can-NOT-use-WebView's-local-storage?]]
 
+JSLibraries
+- [[How to detect that in JavaScript that Infrared context is ready?]]
+
 Custom ViewController
 - [[How to create custom ViewController?|Custom-viewController]]
 
