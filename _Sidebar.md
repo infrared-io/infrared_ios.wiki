@@ -22,7 +22,7 @@ JSON UI
 - How to create custom UI component?
 
 JSON UI - Advanced
-- How to make element visible only in some orientations (not all supported by Screen)?
+- How to make element visible only in some orientations (not in all supported by Screen)?
 
 JSPlugin
 - [[How to create JSPlugin?|JSPlugin]]
