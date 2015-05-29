@@ -35,6 +35,9 @@ JSPlugin
 JSLibraries
 - [[How to detect in JavaScript that Infrared context is ready?]]
 
+MBProgressHUD
+- [[How to use MBProgressHUD?]]
+
 Custom ViewController
 - [[How to create custom ViewController?|Custom-viewController]]
 
