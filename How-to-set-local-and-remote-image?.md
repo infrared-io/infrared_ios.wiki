@@ -1,4 +1,6 @@
-Inside JSPlugin code any image property can be set.
+Inside JSPlugin code any image property can be set. For this there are two ways.
+
+# Direct way (setting property directly)
 
 ## Local image
 
@@ -16,3 +18,32 @@ var url = NSURL.URLWithString(path);
 var data = NSData.dataWithContentsOfURL(url);
 var remoteImage = UIImage.imageWithData(data);
 ```
+
+# DataBinding way (let the system do all the work for you)
+
+For this you need to add "dataBinding" property to Image and point it to value in associated JSPlugin.
+
+Example (JSON):
+```json
+{
+    "id": "userImage",
+    "type": "imageView",
+    "dataBinding": [
+        {
+            "property": "image",
+            "data": "this.imageUrl"
+        }
+    ]
+}
+```
+Example (JSPlugin):
+```javascript
+IR.plugin("user_details", {
+    "imageUrl": "path_to_local_or_remote_image"; // "http://" or "https://" prefix is obligatory for remote image,
+    "updateImage": function () {
+        this.imageUrl = "new_path";
+    }
+});
+```
+
+If you want to change image just set new path in JSPlugin value (like in method "updateImage").
