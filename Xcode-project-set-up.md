@@ -41,3 +41,4 @@ You'll need to copy source for following dependencies:
 2) 'Antenna', version '2.0.0'  
 3) 'RESideMenu', version '4.0.x'  
 4) 'IQKeyboardManager'  
+5) 'MBProgressHUD', version '0.9.x'
