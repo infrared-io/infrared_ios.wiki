@@ -41,9 +41,9 @@ MBProgressHUD
 Custom ViewController
 - [[How to create custom ViewController?|Custom-viewController]]
 
-Versioning and Labeling
-- How to do versioning/labeling with dropbox?
-- How to do versioning/labeling with local/remote server?
+Versioning
+- How to do versioning with dropbox?
+- How to do versioning with local/remote server?
 - [[How to test auto-update process?]]
 
 System Architecture
