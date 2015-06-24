@@ -13,6 +13,7 @@ There are number of methods available in JSPlugin, which should simplify process
 - (void) pushViewControllerWithScreenId:(NSString *)screenId animated:(BOOL)animated withData:(id)data;
 - (void) pushViewControllerWithId:(NSString *)viewControllerId animated:(BOOL)animated;
 - (void) pushViewControllerWithId:(NSString *)viewControllerId animated:(BOOL)animated withData:(id)data;
+- (void) popViewControllerAnimated:(BOOL)animated;
 
 - (void) presentViewControllerWithScreenId:(NSString *)screenId animated:(BOOL)animated;
 - (void) presentViewControllerWithScreenId:(NSString *)screenId animated:(BOOL)animated withData:(id)data;
@@ -33,7 +34,7 @@ When calling those methods inside plugin keyword "this" is necessary.
 ### Example:
 
 ```javascript
-infrared.plugin("myPluginName", {
+IR.plugin("myPluginName", {
     "showProductDetails" : function (data) {
         this.pushViewControllerWithScreenIdAnimatedWithData('product_details_screen', true, data);
     }
