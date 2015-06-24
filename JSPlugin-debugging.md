@@ -20,12 +20,10 @@ Then in Safari open Developer menu and if app is on:
 
 1. Simulator
  - select menu item "iOS Simulator"
- - in sub-menu locate your app's section (in image below it's "infrared" title) and select menu item named as your project (in image below it's "infrared_ios.app")  
+ - in sub-menu locate your app's section (in image below it's "Infrared core" title) and select menu item named "App"
 2. Device
  - select menu item with your device name (it should be below "iOS Simulator")
- - in sub-menu locate your app's section and select menu item named as your project
-
-App section contains number of items named JSContext. Do not select those - they represent temporary objects which will be cleared automatically.  
+ - in sub-menu locate your app's section and select menu item named "App"
 
 In Web Inspector just set breakpoint at position where execution should be paused.
 
