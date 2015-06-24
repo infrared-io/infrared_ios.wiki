@@ -1,14 +1,14 @@
 JSPlugin (JavaScript Plugin) is optional extension to any JSON UI file. 
 
 Plugin has predefined format (look below in Example section):
-- it must have unique name (as 1st parameter of `infrared.plugin` method)
-- it must have dictionary with data and/or functions (as 2nd parameter of `infrared.plugin` method)
+- it must have unique name (as 1st parameter of `IR.plugin` method)
+- it must have dictionary with data and/or functions (as 2nd parameter of `IR.plugin` method)
 
-Do not put any code outside `infrared.plugin` method. It will not be included and may prevent system to properly load the Plugin.
+Do not put any code outside `IR.plugin` method. It will not be included and may prevent system to properly load the Plugin.
 
 ### Example:
 ```javascript
-infrared.plugin("myPluginName", {
+IR.plugin("myPluginName", {
     "myInt" : 2,
     "myString" : "",
     "myData" : {
@@ -49,7 +49,7 @@ If file is inside Xcode project file name is enough (e.g. `"my_screen_plugin.js"
 System provided number of methods which are equivalent to UIViewController methods:
 
 ```javascript
-infrared.plugin("myPluginName", {
+IR.plugin("myPluginName", {
     "viewDidLoad" : function () {
         
     },
@@ -76,7 +76,7 @@ Data binding can be defined with JS data structures. Any change inside Plugin fu
 
 System tracks data structure updates, inside Plugin functions (e.g. `this.myInt`, `this.myString`, `this.myData `, `this.myData.value_2`). When data binding value is changed system updates UI component.
 
-Changing sub-values (e.g. `this.myData.value_3`) in bind data structures (e.g. `this.myData`) will NOT trigger UI update. If sub-value is changed and there is need to update UI method `...` should be called explicitly.
+Changing sub-values (e.g. `this.myData.value_3`) in bind data structures (e.g. `this.myData`) will NOT trigger UI update. If sub-value is changed and there is need to update UI method `this.updateComponentsWithDataBindingKey('root_variable_name')` should be called explicitly (e.g. `this.updateComponentsWithDataBindingKey('myData');`).
 
 ### Example
 
