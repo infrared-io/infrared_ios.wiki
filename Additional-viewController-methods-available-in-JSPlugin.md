@@ -6,6 +6,10 @@ There are number of methods available in JSPlugin, which should simplify process
 
 3. getting ViewController
 
+4. show Alert
+
+5. show ActionSheet
+
 ### Methods:
 
 ```objc
@@ -27,6 +31,20 @@ There are number of methods available in JSPlugin, which should simplify process
 
 - (NSArray *) controllersWithId:(NSString *)controllerId;
 - (NSArray *) controllersWithScreenId:(NSString *)screenId; 
+
+- (void) showAlertViewWithTitle:(NSString *)title
+                        message:(NSString *)message
+                         action:(NSString *)action
+                         cancel:(NSString *)cancelTitle
+                   otherButtons:(NSArray *)otherTitlesArray
+                           data:(id)data;
+
+- (void) showActionSheetWithTitle:(NSString *)title
+                           action:(NSString *)action
+                           cancel:(NSString *)cancelTitle
+                      destructive:(NSString *)destructiveTitle
+                     otherButtons:(NSArray *)otherTitlesArray
+                            data:(id)data;
 ```
 
 When calling those methods inside plugin keyword "this" is necessary.
