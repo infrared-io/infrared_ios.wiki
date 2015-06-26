@@ -13,7 +13,6 @@ It has following parameters:
     - `language_key`: 2 letter language key (e.g. "en")
     - `language_file_path`: path to language file (local or remote)
   - `default`: default language key - used when there is no match for device language
-- `label`: defines label key (white label key) which should be used to differentiate customers (not end customers but companies which purchased product, e.g. version for CocaCola and Pepsi) if app is white labeled. If app is not white labeled this param is not important, but should NOT be empty (put any string)
 - `version`: integer number defining app version. Used to track version updates. Every time new version should be loaded on devices (phones, tablets) this number should be increased
 
 `App.json` is NOT required name, file could have any name.
