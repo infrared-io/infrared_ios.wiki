@@ -54,7 +54,6 @@ It has following parameters:
       "sr": "sr.json"
     }
   },
-  "label": "dev",
   "version": 4
 }
 ```
