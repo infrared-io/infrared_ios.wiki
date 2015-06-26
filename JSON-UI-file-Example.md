@@ -1,23 +1,21 @@
 
 ```json
 {
-  "id" : "ir_main_screen",
+  "id" : "ir_combination_of_views",
   "controller" : {
-    "id" : "ir_main_screen_vc",
-    "useExistingClass" : "",
-    "controllerType" : "viewController",
-    "title" : "InfraRed VC",
-    "jsPluginPath" : "ir_main_screen_plugin.js",
-    "autoLayoutKeyboardHandling" : true,
+    "supportedInterfaceOrientations" : "UIInterfaceOrientationPortrait | UIInterfaceOrientationPortraitUpsideDown | UIInterfaceOrientationLandscapeLeft | UIInterfaceOrientationLandscapeRight",
+    "title" : "i18n.ir_main_vc_title",
+    "jsPluginPath" : "ir_combination_of_views_plugin.js",
     "navigationController" : {
       "autoAddIfNeeded" : true,
       "hideNavigationBar" : false
     }
   },
-  "view" : [
-    {
-      "orientation" : "portrait,landscape",
-      "root" : {
+  "view" : {
+    "id": "root_view",
+    "type": "view",
+    "subviews": [
+      {
         "id" : "whole_ui",
         "type" : "view",
         "backgroundColor" : "#00ff0080",
@@ -36,7 +34,7 @@
                     "id" : "title_label",
                     "type" : "label",
                     "backgroundColor" : "#ff000080",
-                    "text" : "TH Label",
+                    "text" : "IR Label",
                     "textAlignment" : "NSTextAlignmentCenter",
                     "textColor" : "#ffffffaa",
                     "font" : "SystemBold, 16",
@@ -44,25 +42,24 @@
                     "dataBinding" : [
                       {
                         "property" : "text",
-                        "mode" : "oneWayFromData",
-                        "data" : "this.test6[0]"
+                        "data" : "this.firstLabelData.text"
                       }
                     ],
                     "gestureRecognizers" : [
                       {
-                        "id" : "tapGROnTHLabel",
+                        "id" : "tapGROnIRLabel",
                         "gestureType" : "tap",
                         "numberOfTapsRequired" : 1,
                         "numberOfTouchesRequired" : 1,
-                        "requireGestureRecognizerToFail" : "doubleTapGROnTHLabel",
-                        "gestureActions" : "this.test3();"
+                        "requireGestureRecognizerToFail" : "doubleTapGROnIRLabel",
+                        "gestureActions" : "this.gestureRecognizer1();"
                       },
                       {
-                        "id" : "doubleTapGROnTHLabel",
+                        "id" : "doubleTapGROnIRLabel",
                         "gestureType" : "tap",
                         "numberOfTapsRequired" : 2,
                         "numberOfTouchesRequired" : 1,
-                        "gestureActions" : "this.test4();"
+                        "gestureActions" : "this.gestureRecognizer2();"
                       }
                     ]
                   },
@@ -71,14 +68,14 @@
                     "type" : "textField",
                     "backgroundColor" : "#ff000080",
                     "textColor" : "#ffffffaa",
-                    "placeholder" : "TH TextField",
+                    "placeholder" : "i18n.ir_text_field_placeholder",
                     "borderStyle" : "UITextBorderStyleLine",
                     "font" : "System, 16",
                     "dataBinding" : [
                       {
                         "property" : "text",
                         "mode" : "twoWay",
-                        "data" : "this.test6[0]"
+                        "data" : "this.firstLabelData.data.first"
                       }
                     ]
                   },
@@ -95,7 +92,7 @@
                       {
                         "property" : "text",
                         "mode" : "twoWay",
-                        "data" : "this.textFieldText"
+                        "data" : "this.firstLabelData.data.first"
                       }
                     ]
                   },
@@ -103,80 +100,54 @@
                     "id" : "bottom_button1",
                     "type" : "button",
                     "backgroundColor" : "#ff000080",
-                    "normalTitle" : "TH Button 1",
+                    "normalTitle" : "i18n.ir_button_1",
                     "normalTitleColor" : "#ffffffaa",
                     "highlightedTitleColor" : "#ffffff80",
                     "font" : "SystemBold, 16",
-                    "touchUpInsideActions" : "this.pushViewControllerWithScreenIdAnimated('ir_table_view', true);"
+                    "touchUpInsideActions" : "this.button1Action();"
                   },
                   {
                     "id" : "bottom_button2",
                     "type" : "button",
                     "backgroundColor" : "#ff000080",
-                    "normalTitle" : "TH Button 2",
+                    "normalTitle" : "i18n.ir_button_2",
                     "normalTitleColor" : "#ffffffaa",
                     "highlightedTitleColor" : "#ffffff80",
                     "font" : "SystemBold, 16",
-                    "touchUpInsideActions" : "this.test4(); /*this.test4.test41();*/"
+                    "touchUpInsideActions" : "this.button2Action();"
                   },
                   {
                     "id" : "bottom_button3",
                     "type" : "button",
                     "backgroundColor" : "#ff000080",
-                    "normalTitle" : "TH Button 3",
+                    "normalTitle" : "i18n.ir_button_3",
                     "normalTitleColor" : "#ffffffaa",
                     "highlightedTitleColor" : "#ffffff80",
                     "font" : "SystemBold, 16",
-                    "touchUpInsideActions" : "this.touchUpInsideActionsWithEvent(control, event);"
+                    "touchUpInsideActions" : "this.button3Action(control, event);"
                   }
                 ],
                 "constraints" : [
                   {
-                    "visualFormat" : "H:|-[title_label(>=100)]-|",
-                    "views" : [
-                      "title_label"
-                    ]
+                    "visualFormat" : "H:|-[title_label(>=100)]-|"
                   },
                   {
-                    "visualFormat" : "H:|-[text_field(>=100)]-|",
-                    "views" : [
-                      "text_field"
-                    ]
+                    "visualFormat" : "H:|-[text_field(>=100)]-|"
                   },
                   {
-                    "visualFormat" : "H:|-[text_field2(>=100)]-|",
-                    "views" : [
-                      "text_field2"
-                    ]
+                    "visualFormat" : "H:|-[text_field2(>=100)]-|"
                   },
                   {
-                    "visualFormat" : "V:|-[title_label(==40)]-[text_field(==40)]-[text_field2(==40)]-50-[bottom_button1(==30)]-[bottom_button2(==30)]-[bottom_button3(==30)]-|",
-                    "views" : [
-                      "title_label",
-                      "text_field",
-                      "text_field2",
-                      "bottom_button1",
-                      "bottom_button2",
-                      "bottom_button3"
-                    ]
+                    "visualFormat" : "V:|-[title_label(==40)]-[text_field(==40)]-[text_field2(==40)]-50-[bottom_button1(==30)]-[bottom_button2(==30)]-[bottom_button3(==30)]-|"
                   },
                   {
-                    "visualFormat" : "H:|-105-[bottom_button1(>=100)]-105-|",
-                    "views" : [
-                      "bottom_button1"
-                    ]
+                    "visualFormat" : "H:|-105-[bottom_button1(>=100)]-105-|"
                   },
                   {
-                    "visualFormat" : "H:|-105-[bottom_button2(>=100)]-105-|",
-                    "views" : [
-                      "bottom_button2"
-                    ]
+                    "visualFormat" : "H:|-105-[bottom_button2(>=100)]-105-|"
                   },
                   {
-                    "visualFormat" : "H:|-105-[bottom_button3(>=100)]-105-|",
-                    "views" : [
-                      "bottom_button3"
-                    ]
+                    "visualFormat" : "H:|-105-[bottom_button3(>=100)]-105-|"
                   }
                 ]
               }
@@ -194,7 +165,7 @@
                 "id": "bar_button_1",
                 "type": "barButtonItem",
                 "style": "UIBarButtonItemStylePlain",
-                "title": "BBI-1",
+                "title": "i18n.ir_bar_button_1",
                 "backgroundColor" : "#ff000080",
                 "action" : "this.barButtonItemAction(control);"
               },
@@ -219,7 +190,7 @@
                 "id": "bar_button_5",
                 "type": "barButtonItem",
                 "style": "UIBarButtonItemStylePlain",
-                "title": "BBI-3",
+                "title": "i18n.ir_bar_button_3",
                 "action" : "this.barButtonItemAction(control);"
               }
             ]
@@ -227,22 +198,13 @@
         ],
         "constraints" : [
           {
-            "visualFormat" : "H:|-5-[internal_scroll_view]-5-|",
-            "views" : [
-              "internal_scroll_view"
-            ]
+            "visualFormat" : "H:|-5-[internal_scroll_view]-5-|"
           },
           {
-            "visualFormat" : "H:|-0-[toolbar_object]-0-|",
-            "views" : [
-              "toolbar_object"
-            ]
+            "visualFormat" : "H:|-0-[toolbar_object]-0-|"
           },
           {
-            "visualFormat" : "V:|[internal_view]|",
-            "views" : [
-              "internal_view"
-            ]
+            "visualFormat" : "V:|[internal_view]|"
           },
           {
             "withItem": "internal_view",
@@ -263,14 +225,19 @@
             "constant": "-5"
           },
           {
-            "visualFormat" : "V:|-5-[internal_scroll_view]-5-[toolbar_object]-0-|",
-            "views" : [
-              "internal_scroll_view", "toolbar_object"
-            ]
+            "visualFormat" : "V:|-5-[internal_scroll_view]-5-[toolbar_object]-0-|"
           }
         ]
       }
-    }
-  ]
+    ],
+    "constraints": [
+      {
+        "visualFormat": "H:|-0-[whole_ui]-0-|"
+      },
+      {
+        "visualFormat": "V:|-0-[whole_ui]-0-|"
+      }
+    ]
+  }
 }
 ```
