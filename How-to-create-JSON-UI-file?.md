@@ -30,9 +30,7 @@ Following extensions are available:
 
 ```json
 "controller" : {
-  "id" : "am_main_screen_vc",
   "useExistingClass" : "AMMainVC",
-  "controllerType" : "viewController",
   "title" : "Home",
   "jsPluginPath" : "am_main_screen_plugin.js",
   "preferredStatusBarStyle" : "UIStatusBarStyleLightContent",
