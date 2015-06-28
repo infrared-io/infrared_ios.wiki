@@ -13,6 +13,7 @@ It has following parameters:
     - `language_key`: 2 letter language key (e.g. "en")
     - `language_file_path`: path to language file (local or remote)
   - `default`: default language key - used when there is no match for device language
+- `silentUpdate`: bool value defining should user confirm installation of new version. This should be primarily used for app that have `App.json` as part of app archive. It also make sense to use it when app is updated in App Store - no need for user to confirm new version of `App.json` when app is explicitly updated.
 - `version`: integer number defining app version. Used to track version updates. Every time new version should be loaded on devices (phones, tablets) this number should be increased
 
 `App.json` is NOT required name, file could have any name.
@@ -53,6 +54,7 @@ It has following parameters:
       "sr": "sr.json"
     }
   },
+  "silentUpdate": false,
   "version": 4
 }
 ```
