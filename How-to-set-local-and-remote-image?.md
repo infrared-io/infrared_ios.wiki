@@ -1,24 +1,5 @@
 Inside JSPlugin code any image property can be set. For this there are two ways.
 
-# Direct way (setting property directly)
-
-## Local image
-
-```javascript
-var localImage = UIImage.imageNamed('map_pin.png');
-```
-
-## Remote image
-
-Path to remote image must be prefixed with URL-Scheme - "http://" or "https://".
-
-```javascript
-var path = 'path_to_file_on_server'; // "http://" or "https://" prefix is obligatory
-var url = NSURL.URLWithString(path);
-var data = NSData.dataWithContentsOfURL(url);
-var remoteImage = UIImage.imageWithData(data);
-```
-
 # DataBinding way (let the system do all the work for you)
 
 For this you need to add "dataBinding" property to Image and point it to value in associated JSPlugin.
@@ -47,3 +28,23 @@ IR.plugin("user_details", {
 ```
 
 If you want to change image just set new path in JSPlugin value (like in method "updateImage").
+
+
+# Direct way (setting property directly)
+
+## Local image
+
+```javascript
+var localImage = UIImage.imageNamed('map_pin.png');
+```
+
+## Remote image
+
+Path to remote image must be prefixed with URL-Scheme - "http://" or "https://".
+
+```javascript
+var path = 'path_to_file_on_server'; // "http://" or "https://" prefix is obligatory
+var url = NSURL.URLWithString(path);
+var data = NSData.dataWithContentsOfURL(url);
+var remoteImage = UIImage.imageWithData(data);
+```
