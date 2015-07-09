@@ -39,7 +39,6 @@ App.json (JSON UI paths)
     }
   ],
   "mainScreenId": "shope_entrance_id",
-  "label": "dev",
   "version": 27
 }
 ```
