@@ -11,7 +11,23 @@ If project uses remote resources in combination with `baseUrl` parameter (define
 
 ### Adding JSPlugin to resources
 
-By default Xcode doesn't threat JS files as resources and does not copy them to app bundle. This has to be fixed by manually adding any JS file created by user.  
+By default Xcode doesn't threat JS files as resources and does not copy them to app bundle. This has to be fixed by either adding "Run Script Phase" or manually adding each JS file created by user.
+
+**Automatically - recommended**
+
+To enable automatic copying of JS files do following: 
+   
+1. open app target and go to "Build Phases" tab    
+2. there click on plus button (upper left corner) and choose "New Run Script Phase"    
+3. move newly added built phase to second from top position (below "Target Dependencies")
+4. in text area of build phase copy text below    
+```sh
+find ${PROJECT_DIR}/ -name "*.js" -type f  -exec cp  {} ${BUILT_PRODUCTS_DIR}/${PRODUCT_NAME}.app \;
+```
+
+That is it - you don't need to think any more about copying JS file. :)
+
+**Manually - NOT recommended**  
 
 To add JS file to app bundle do following:  
 
