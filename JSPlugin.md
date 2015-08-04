@@ -8,7 +8,7 @@ Do not put any code outside `IR.plugin` method. It will not be included and may 
 
 ### Example:
 ```javascript
-IR.plugin("myPluginName", {
+IR.plugin({
     "myInt" : 2,
     "myString" : "",
     "myData" : {
@@ -49,7 +49,7 @@ If file is inside Xcode project file name is enough (e.g. `"my_screen_plugin.js"
 System provided number of methods which are equivalent to UIViewController methods:
 
 ```javascript
-IR.plugin("myPluginName", {
+IR.plugin({
     "viewDidLoad" : function () {
         
     },
