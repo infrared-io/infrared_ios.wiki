@@ -27,8 +27,8 @@ There are number of methods available in JSPlugin, which should simplify process
 - (void) dismissViewControllerAnimated:(BOOL)animated;
 
 - (IRView *) viewWithId:(NSString *)viewId;
-- (void)showComponentWithId:(NSString *)componentId;
-- (void)hideComponentWithId:(NSString *)componentId;
+- (void)showViewWithId:(NSString *)componentId;
+- (void)hideViewWithId:(NSString *)componentId;
 
 - (NSArray *) controllersWithId:(NSString *)controllerId;
 - (NSArray *) controllersWithScreenId:(NSString *)screenId; 
