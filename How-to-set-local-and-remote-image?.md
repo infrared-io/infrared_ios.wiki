@@ -19,7 +19,7 @@ Example (JSON):
 ```
 Example (JSPlugin):
 ```javascript
-IR.plugin("user_details", {
+IR.plugin({
     "imageUrl": "path_to_local_or_remote_image"; // "http://" or "https://" prefix is obligatory for remote image,
     "updateImage": function () {
         this.imageUrl = "new_path";
