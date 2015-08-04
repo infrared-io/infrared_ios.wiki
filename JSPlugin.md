@@ -1,8 +1,7 @@
 JSPlugin (JavaScript Plugin) is optional extension to any JSON UI file. 
 
 Plugin has predefined format (look below in Example section):
-- it must have unique name (as 1st parameter of `IR.plugin` method)
-- it must have dictionary with data and/or functions (as 2nd parameter of `IR.plugin` method)
+- it must have dictionary with data and/or functions    
 
 Do not put any code outside `IR.plugin` method. It will not be included and may prevent system to properly load the Plugin.
 
