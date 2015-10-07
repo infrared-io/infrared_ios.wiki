@@ -26,15 +26,18 @@ It has following parameters:
   "screens": [
     {
       "deviceType": "phone",
-      "path": "ir_main_screen.json"
+      "path": "ir_starting_screen.json",
+      "jsPluginPath" : "ir_starting_screen_plugin.js"
     },
     {
       "deviceType": "phone",
-      "path": "ir_table_view.json"
+      "path": "ir_combination_of_views.json",
+      "jsPluginPath" : "ir_combination_of_views_plugin.js"
     },
     {
-      "deviceType": "tablet",
-      "path": "ir_main_screen_tablet.json"
+      "deviceType": "phone",
+      "path": "ir_table_view.json",
+      "jsPluginPath" : "ir_table_view_plugin.js"
     }
   ],
   "jsLibraries": [
