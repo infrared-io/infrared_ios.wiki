@@ -28,19 +28,18 @@ IR.plugin({
 When accessing data/functions/methods which are part of Plugin/ViewController keyword `this` has to be used (e.g `this.myOtherFunction()`).
 System will automatically detect is desired data/function/method in Plugin or ViewController and proceed accordingly.
 
-### Define JSPlugin in JSON UI file
+### Define JSPlugin in app.json file
 ```json
-{
-    "id" : "my_screen_id",
-    "controller" : {
-        ...
-        "jsPluginPath" : "my_screen_plugin.js",
-        ...
+"screens": [
+    {
+      "deviceType": "phone",
+      "path": "ir_starting_screen.json",
+      "jsPluginPath" : "ir_starting_screen_plugin.js"
     }
-}
+]
 ```
 
-Plugin should be defined in `"controller"` section with key `"jsPluginPath"`. 
+Plugin should be defined in single screen object with key `"jsPluginPath"` (`"screens"` section). 
 If file is inside Xcode project file name is enough (e.g. `"my_screen_plugin.js"`). If file should be loaded from server full path should be entered (e.g. `"https://www.mysite.com/my_project/my_screen_plugin.js"`)
 
 ## UIViewController interface methods
