@@ -40,34 +40,24 @@ To add JS file to app bundle do following:
 
 ### Example
 
-App.json (JSON UI paths)
+App.json (JSON UI and JSPlugin paths)
 ```json
 {
   "id": "demo_app",
   "screens": [
     {
       "deviceType": "phone",
-      "path": "shop_entrance.json"
+      "path": "shop_entrance.json",
+      "jsPluginPath" : "shop_entrance_plugin.js"
     },
     {
       "deviceType": "phone",
-      "path": "product_details.json"
+      "path": "product_details.json",
+      "jsPluginPath" : "product_details_plugin.js"
     }
   ],
   "mainScreenId": "shope_entrance_id",
   "version": 27
-}
-```
-
-Screen.json (JSPlugin path)
-```json
-{
-    "id" : "my_screen_id",
-    "controller" : {
-        
-        "jsPluginPath" : "my_screen_plugin.js",
-        
-    }
 }
 ```
 
