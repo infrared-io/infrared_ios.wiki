@@ -42,3 +42,4 @@ You'll need to copy source for following dependencies:
 3) 'RESideMenu', version '4.0.x'  
 4) 'IQKeyboardManager'  
 5) 'MBProgressHUD', version '0.9.x'
+5) 'SSKeychain'
