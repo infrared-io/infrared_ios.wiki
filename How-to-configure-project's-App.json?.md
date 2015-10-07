@@ -5,6 +5,7 @@ It has following parameters:
 - `screens`: list of maps where every element hold following information:
   - `deviceType`: defines for which device type should screen be used. Could have values `phone`, `tablet` or both (`phone, tablet`)
   - `path`: path to screen file (local or remote)
+  - `jsPluginPath`: path to js file with interaction logic
 - `jsLibraries`: list of path to all JS libraries (local of remote)
 - `mainScreenId`: id of starting screen - needed by infrared library to know what screen to show at start
 - `baseUrl`: this param should be used if majority of files/resources are on one server, then instead of full url for each file only relative url can be used
