@@ -15,7 +15,6 @@ Every Screen file consist of following blocks:
 It's behaviour could be controlled through following params:
 - `title`:
 - `useExistingClass`:
-- `jsPluginPath`:
 - `preferredStatusBarStyle`:
 - `prefersStatusBarHidden`:
 - `autoLayoutKeyboardHandling`:
@@ -32,7 +31,6 @@ Following extensions are available:
 "controller" : {
   "useExistingClass" : "AMMainVC",
   "title" : "Home",
-  "jsPluginPath" : "am_main_screen_plugin.js",
   "preferredStatusBarStyle" : "UIStatusBarStyleLightContent",
   "autoLayoutKeyboardHandling" : false,
   "navigationController" : {
