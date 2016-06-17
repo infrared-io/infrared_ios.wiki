@@ -1,4 +1,4 @@
-System is designed to enable debugging of functions in JSPlugin. For debugging Safari's 'Web Inspector" is suggested.
+System is designed to enable debugging of functions in JS controller. For debugging Safari's 'Web Inspector" is suggested.
 
 Debugging works with Simulator and Device.  
 
