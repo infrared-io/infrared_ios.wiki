@@ -3,11 +3,11 @@ JS controller is optional extension to any JSON UI file.
 Controller has predefined format (look below in Example section):
 - it must have dictionary with data and/or functions    
 
-Do not put any code outside `IR.plugin` method. It will not be included and may prevent system to properly load the controller.
+Do not put any code outside `IR.controller` method. It will not be included and may prevent system to properly load the controller.
 
 ### Example:
 ```javascript
-IR.plugin({
+IR.controller({
     "myInt" : 2,
     "myString" : "",
     "myData" : {
@@ -47,7 +47,7 @@ If file is inside Xcode project file name is enough (e.g. `"my_screen_plugin.js"
 System provided number of methods which are equivalent to UIViewController methods:
 
 ```javascript
-IR.plugin({
+IR.controller({
     "viewDidLoad" : function () {
         
     },
