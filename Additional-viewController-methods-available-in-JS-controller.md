@@ -1,4 +1,4 @@
-There are number of methods available in JSPlugin, which should simplify process of
+There are number of methods available in JS controller, which should simplify process of
 
 1. showing new ViewController - ether as next in navigation-stack (`push...`) or as modal dialog (`present...`)
 
@@ -48,7 +48,7 @@ There are number of methods available in JSPlugin, which should simplify process
                         :(id)data;
 ```
 
-When calling those methods inside plugin keyword "this" is necessary.
+When calling those methods inside controller keyword "this" is necessary.
 
 ### Example:
 
