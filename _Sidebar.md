@@ -24,7 +24,7 @@ JSON UI
 JSON UI - Advanced
 - [[How to make element visible only in some orientations (not in all supported by Screen)?]]
 
-JSPlugin
+JS controller
 - [[How to create JS controller?|JS-Controller]]
 - [[How to push/present new ViewController and show/hide view?|Additional-viewController-methods-available-in-JS-controller]]
 - [[How to manipulate (create/update/remove) UI components?]]
@@ -49,7 +49,7 @@ Versioning
 System Architecture
 - Component model Architecture
 - Data Binding Architecture
-- JSPlugin Architecture
+- JS controller Architecture
 
 ***
 
