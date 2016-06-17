@@ -14,7 +14,6 @@ Every Screen file consist of following blocks:
 
 It's behaviour could be controlled through following params:
 - `title`:
-- `useExistingClass`:
 - `preferredStatusBarStyle`:
 - `prefersStatusBarHidden`:
 - `autoLayoutKeyboardHandling`:
@@ -29,7 +28,6 @@ Following extensions are available:
 
 ```json
 "controller" : {
-  "useExistingClass" : "AMMainVC",
   "title" : "Home",
   "preferredStatusBarStyle" : "UIStatusBarStyleLightContent",
   "autoLayoutKeyboardHandling" : false,
