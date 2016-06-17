@@ -1,4 +1,4 @@
-In cases when JSPlugin is not sufficient to accomplish a goal, custom ViewController should be used. Typical case is processing huge amount of data or implementing custom behaviour not supported by system.
+In cases when JS controller is not sufficient to accomplish a goal, custom ViewController should be used. Typical case is processing huge amount of data or implementing custom behaviour not supported by system.
 
 There are couple prerequisites to properly define custom ViewController (those are related to .h file):
 
@@ -6,7 +6,7 @@ There are couple prerequisites to properly define custom ViewController (those a
 
 2. Protocol `IRViewControllerExport` has to be registered (NO method should be implemented in .m file)
 
-3. Data and methods that need to be available in JSPlugin had be to part of additional (user defined) protocol (in example below `MyCustomVCExport`)
+3. Data and methods that need to be available in JS controller had be to part of additional (user defined) protocol (in example below `MyCustomVCExport`)
  - this protocol must extend protocol `JSExport`
 
 There are NO prerequisites that apply to .m file. 
