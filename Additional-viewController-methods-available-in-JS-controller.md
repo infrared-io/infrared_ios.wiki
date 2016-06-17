@@ -53,7 +53,7 @@ When calling those methods inside controller keyword "this" is necessary.
 ### Example:
 
 ```javascript
-IR.plugin({
+IR.controller({
     "showProductDetails" : function (data) {
         this.pushViewControllerWithScreenIdAnimatedWithData('product_details_screen', true, data);
     }
