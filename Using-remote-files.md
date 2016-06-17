@@ -2,7 +2,7 @@ Files used by system can be stored outside of Xcode project - remotely, on serve
 
 System uses following file types:  
 - JSON UI files
-- JavaScript Plugins
+- JavaScript controllers
 - images/documents/other resources
 
 Remote files can be references with:  
