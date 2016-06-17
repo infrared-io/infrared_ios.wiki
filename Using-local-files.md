@@ -2,14 +2,14 @@ Files used by system can be stored inside Xcode project.
 
 System uses following file types:   
 - JSON UI files
-- JavaScript Plugins
+- JavaScript controllers
 - images/documents/other resources 
 
 During build process Xcode copies all resources in root folder (unless default behaviour is changed by user). To reference local file entering file name is enough (e.g. `product_details_screen.json` or `circle.png`).
 
 If project uses remote resources in combination with `baseUrl` parameter (defined in App.json), use prefix `file://` to ensure that local file is loaded. 
 
-### Adding JSPlugin to resources
+### Adding JS controller to resources
 
 By default Xcode doesn't threat JS files as resources and does not copy them to app bundle. This has to be fixed by either adding "Run Script Phase" or manually adding each JS file created by user.
 
@@ -35,12 +35,12 @@ To add JS file to app bundle do following:
 2. select your target  
 3. select "Build Phases" tab  
 4. expand group "Copy Bundle Resources"  
- - ensure that all project's JSPlugin files are included  
+ - ensure that all project's JS controller files are included  
  - if any is missing add it by dragging from Project Navigator  
 
 ### Example
 
-App.json (JSON UI and JSPlugin paths)
+App.json (JSON UI and JS controller paths)
 ```json
 {
   "id": "demo_app",
@@ -48,12 +48,12 @@ App.json (JSON UI and JSPlugin paths)
     {
       "deviceType": "phone",
       "path": "shop_entrance.json",
-      "jsPluginPath" : "shop_entrance_plugin.js"
+      "controller" : "shop_entrance_plugin.js"
     },
     {
       "deviceType": "phone",
       "path": "product_details.json",
-      "jsPluginPath" : "product_details_plugin.js"
+      "controller" : "product_details_plugin.js"
     }
   ],
   "mainScreenId": "shope_entrance_id",
