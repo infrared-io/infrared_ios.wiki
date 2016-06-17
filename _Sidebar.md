@@ -26,7 +26,7 @@ JSON UI - Advanced
 
 JSPlugin
 - [[How to create JS controller?|JS-Controller]]
-- [[How to push/present new ViewController and show/hide view?|Additional-viewController-methods-available-in-JSPlugin]]
+- [[How to push/present new ViewController and show/hide view?|Additional-viewController-methods-available-in-JS-controller]]
 - [[How to manipulate (create/update/remove) UI components?]]
 - [[How to set local and remote image?]]
 - [[How to debug JSPlugin code?|JSPlugin-debugging]]
