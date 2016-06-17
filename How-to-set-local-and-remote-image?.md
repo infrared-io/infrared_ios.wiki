@@ -1,8 +1,8 @@
-Inside JSPlugin code any image property can be set. For this there are two ways.
+Inside JS controller code any image property can be set. For this there are two ways.
 
 # DataBinding way (let the system do all the work for you)
 
-For this you need to add "dataBinding" property to Image and point it to value in associated JSPlugin.
+For this you need to add "dataBinding" property to Image and point it to value in associated JS controller.
 
 Example (JSON):
 ```json
@@ -17,7 +17,7 @@ Example (JSON):
     ]
 }
 ```
-Example (JSPlugin):
+Example (JS controller):
 ```javascript
 IR.controller({
     "imageUrl": "path_to_local_or_remote_image"; // "http://" or "https://" prefix is obligatory for remote image,
@@ -27,7 +27,7 @@ IR.controller({
 });
 ```
 
-If you want to change image just set new path in JSPlugin value (like in method "updateImage").
+If you want to change image just set new path in JS controller value (like in method "updateImage").
 
 
 # Direct way (setting property directly)
