@@ -5,7 +5,8 @@ It has following parameters:
 - `screens`: list of maps where every element hold following information:
   - `deviceType`: defines for which device type should screen be used. Could have values `phone`, `tablet` or both (`phone, tablet`)
   - `path`: path to screen file (local or remote)
-  - `jsPluginPath`: path to js file with interaction logic
+  - `controller`: path to js file with interaction logic
+  - `nativeController`: name of ObjC class that should be used (to read/set properties and run methods from native code),
 - `jsLibraries`: list of path to all JS libraries (local of remote)
 - `mainScreenId`: id of starting screen - needed by infrared library to know what screen to show at start
 - `baseUrl`: this param should be used if majority of files/resources are on one server, then instead of full url for each file only relative url can be used
@@ -28,17 +29,18 @@ It has following parameters:
     {
       "deviceType": "phone",
       "path": "ir_starting_screen.json",
-      "jsPluginPath" : "ir_starting_screen_plugin.js"
+      "controller" : "ir_starting_screen_plugin.js",
+      "nativeController": "StartingScreenViewController"
     },
     {
       "deviceType": "phone",
       "path": "ir_combination_of_views.json",
-      "jsPluginPath" : "ir_combination_of_views_plugin.js"
+      "controller" : "ir_combination_of_views_plugin.js"
     },
     {
       "deviceType": "phone",
       "path": "ir_table_view.json",
-      "jsPluginPath" : "ir_table_view_plugin.js"
+      "controller" : "ir_table_view_plugin.js"
     }
   ],
   "jsLibraries": [
