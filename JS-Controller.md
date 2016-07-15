@@ -20,7 +20,7 @@ IR.controller({
     },
     "myOtherFunction" : function () {
         console.log("show this message in Safari's Web Inspector console")
-        console.nslog("show this message in Xcode console")
+        NSLog("show this message in Xcode console")
     }
 });
 ```
