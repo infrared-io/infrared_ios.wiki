@@ -66,7 +66,7 @@ IR.controller({
 });
 ```
 
-Each of those will be automatically called when ever OS calls UIViewController equivalents. This allow tracking of ViewController state inside Controller and can remove need for implementing [[custom ViewController|Custom-viewController]].
+Each of those will be automatically called whenever OS calls UIViewController equivalents. This allow tracking of ViewController state inside Controller and can remove need for implementing [[custom ViewController|Custom-viewController]].
 
 ## Data Binding
 
